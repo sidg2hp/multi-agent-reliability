@@ -6,11 +6,12 @@ from benchmark import summarize
 from local_model import MODELS
 
 PUBLIC = Path("results")
+SCREEN_MODELS = ("q05","q15","sm17","q4")
 
 
 def export():
     PUBLIC.mkdir(exist_ok=True)
-    for name in MODELS:
+    for name in SCREEN_MODELS:
         data = json.loads(Path(f"runs/{name}.json").read_text())
         if data["backend"]["model_sha256"] != MODELS[name][1]:
             raise ValueError(name)
@@ -25,7 +26,7 @@ def export():
 
 
 def report():
-    for name in MODELS:
+    for name in SCREEN_MODELS:
         data = json.loads((PUBLIC/(name+".json")).read_text())
         if data["backend"]["model_sha256"] != MODELS[name][1]:
             raise ValueError(name)

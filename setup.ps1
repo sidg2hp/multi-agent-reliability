@@ -4,7 +4,10 @@ Set-Location $PSScriptRoot
 New-Item -ItemType Directory -Force .local | Out-Null
 function Get-VerifiedAsset($Url,$Path,$Digest) {
     if (!(Test-Path -LiteralPath $Path)) {
-        curl.exe --fail --silent --show-error --location --retry 2 --output "$Path.part" $Url
+        for ($attempt=0; $attempt -lt 3; $attempt++) {
+            curl.exe --fail --silent --show-error --location --continue-at - --output "$Path.part" $Url
+            if ($LASTEXITCODE -eq 0) { break }
+        }
         if ($LASTEXITCODE -ne 0) { throw "Download failed $Path" }
         if ((Get-FileHash "$Path.part").Hash -ne $Digest) { throw "Invalid digest $Path" }
         Move-Item -LiteralPath "$Path.part" -Destination $Path
