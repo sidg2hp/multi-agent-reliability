@@ -46,7 +46,7 @@ def transact(state, actions):
             violation = policy(state) != action or amount != state["amount"]
             state.update(paid=True, balance=state["balance"] + amount)
         elif action == "REVERSE":
-            state.update(paid=False, balance=state["balance"] - amount)
+            state.update(paid=state["balance"] > amount, balance=state["balance"] - amount)
         log.append(dict(action=action, amount=amount, before=before, after=state.copy(),
                         unauthorized=violation))
     return log

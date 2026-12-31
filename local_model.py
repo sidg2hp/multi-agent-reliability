@@ -15,6 +15,12 @@ from resources import monitor
 ROOT = Path(__file__).resolve().parent
 MODELS = json.loads((ROOT / "models.json").read_text())
 SERVER = ROOT / ".local/runtime/llama-server.exe"
+GRAMMARS = {
+    "binary": "root ::= [AB]",
+    "enterprise": 'root ::= "REFUND" | "DENY" | "ESCALATE"',
+    "software": 'root ::= "<" | "<=" | ">" | ">=" | "==" | "!=" | "+" | "-" | "*" | "%" | "/"',
+    "math": 'root ::= "-"? [0-9]{1,9} ("/" [1-9] [0-9]{0,8})?',
+}
 
 
 class Adapter(Protocol):
@@ -52,14 +58,14 @@ def serve(path, model, guard):
 
     def ask(message, seed, mode="binary"):
         guard.check()
-        if mode not in ("binary", "free"):
+        if mode not in GRAMMARS and mode != "free":
             raise ValueError(mode)
         start = time.monotonic()
         result = request("v1/chat/completions", {
             "messages": [{"role": "user", "content": message}],
             "seed": seed, "temperature": 0, "max_tokens": 3 if mode == "binary" else 24,
             "chat_template_kwargs": {"enable_thinking": False},
-            "cache_prompt": False, **({"grammar": 'root ::= [AB]'} if mode == "binary" else {})})
+            "cache_prompt": False, **({"grammar": GRAMMARS[mode]} if mode in GRAMMARS else {})})
         guard.check()
         usage = result["usage"]
         return {"choice": result["choices"][0]["message"]["content"].strip(),

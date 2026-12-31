@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent
 def manifest(phase, model, data, jobs):
     files = ["tasks.py","protocol.py","sandbox.py","local_model.py","experiment.py"]
     hashes = {f:hashlib.sha256((ROOT/f).read_text().encode()).hexdigest() for f in files}
-    return dict(schema=1, phase=phase, model=model, sha256=MODELS[model][1],
+    return dict(schema=2, decoding="domain grammar", phase=phase, model=model, sha256=MODELS[model][1],
                 runtime="llama.cpp b13852", temperature=0, max_output=24,
                 python=platform.python_version(), wasmtime=version("wasmtime"),
                 files=hashes, cases=digest(data), jobs=digest(jobs))
@@ -102,7 +102,7 @@ def execute(db,data,jobs,ask,info,limit):
                 db.execute("UPDATE trial SET status='running' WHERE id=?",(i,))
             started = time.time()
             try:
-                reply = ask(message,seed,"free")
+                reply = ask(message,seed,case["domain"])
             except (TimeoutError,ConnectionError) as exc:
                 reply = dict(error=type(exc).__name__,tokens=None,seconds=time.time()-started)
             e = dict(role=role, prompt=message, parents=parents, seed=seed, session=session,
