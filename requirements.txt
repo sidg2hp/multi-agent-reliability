@@ -1,0 +1,2 @@
+wasmtime==36.0.0
+importlib-resources==7.1.0
