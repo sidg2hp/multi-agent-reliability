@@ -1,0 +1,5 @@
+# Development admission protocol
+
+Before running this screen, fix 24 balanced propositions across three domains. Compare constrained A/B, unconstrained A/B and direct YES/NO. Use greedy sampling, one seed, no reasoning mode and fresh contexts. Count all invalid outputs as failures. A paired policy requires both mirrored prompts to agree after mapping to meaning, otherwise it abstains. It consumes two calls. For direct answers, count exact normalized words only. Answers must reach at least 20/24 valid decisions, 18/24 correct and 5/8 correct in each domain for provisional development use. This engineering floor is not a significance test.
+
+Report ordered accuracy, coverage, A frequency, pair agreement, tokens and duration. Do not substitute conditional accuracy for overall success. The semantic prompt removes label mapping, but may still bias Yes or No. These are three shared templates, not independent statistical samples. Freeze new families before any scientific comparison. The original six smoke cases are excluded from selection.
