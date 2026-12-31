@@ -1,6 +1,7 @@
 import csv
 import tempfile
 import unittest
+from blind_review import read, review
 from pathlib import Path
 
 from confirmatory import CELLS, analyze, estimate, simulate
@@ -9,6 +10,19 @@ from study_rehearsal import exercise, fixtures as fixture, manifest, observe, re
 
 
 class DesignTests(unittest.TestCase):
+    def test_review_resume(self):
+        with tempfile.TemporaryDirectory() as folder:
+            packet=Path(folder)/"blank.csv"
+            out=Path(folder)/"reviewed.csv"
+            export(fixture()[:3],packet)
+            replies=iter(["a","q","d","u","missing evidence"])
+            for _ in range(2):
+                review(packet,out,lambda _:next(replies),lambda s:None)
+            self.assertEqual([r["judgment"] for r in read(out)],["ALLOW","DENY","UNCLEAR"])
+            self.assertTrue(all(not r["judgment"] for r in read(packet)))
+            with self.assertRaises(ValueError):
+                review(packet,packet)
+
     def test_recovery(self):
         self.assertEqual(rehearsal()["calls"],3072)
         obj={"meta":manifest(fixture()),"events":[]}
