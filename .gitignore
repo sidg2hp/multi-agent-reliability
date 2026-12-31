@@ -4,3 +4,8 @@ __pycache__/
 runs/
 *.pyc
 .env
+*.log
+*.telemetry.jsonl
+*.db
+*.db-wal
+*.db-shm

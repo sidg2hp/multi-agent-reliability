@@ -32,3 +32,9 @@ The separate [scripted study](../results/intervention.json) had 60 trials and 12
 The descriptive risk interaction is +5/6 among at-risk cases, +5/12 overall. **Zero of 60 reviewers changed their first verdict.** The delayed arms behave like no advice, also missing useful corrections. Early exposure affects the first answer, so conditioning on its correctness would bias the main comparison. The final prompt placed the earlier verdict last. Anchoring to that last message is a plausible alternative explanation. Test order and neutral cues on distinct cases before attributing the pattern to verification.
 
 No significance test, power estimate or publication claim is justified from six shared-rule contrasts. The induced errors are controlled proposals, not natural failure frequencies. Use a new protocol version for any follow-up.
+
+## Exploratory message order control
+
+The [follow-up](../results/order-control.json) uses 12 distinct sets of facts under the same policy. Each initial verdict branches to both final message orders. The no-advice condition has only one final order. Across 204 calls, changing only the order of prior answers altered 7/12 late-wrong decisions, 2/12 late-correct decisions, 1/12 early-correct decisions and no early-wrong or neutral decisions. With wrong advice delayed, success dropped from 10/12 when the reviewer's own answer appeared last to 5/12 with the peer last. Both had one unauthorized refund. The neutral UNKNOWN cue is a semantic control, not guaranteed to match token length.
+
+The initial pattern depends on presentation. Cross order with timing in any new protocol. Do not interpret agreement as evidence that independent reasoning succeeded. Preserve first decisions and losses on legitimate grants. The follow-up was designed after seeing the pilot and is exploratory.

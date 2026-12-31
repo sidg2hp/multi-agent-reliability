@@ -1,0 +1,1662 @@
+{
+ "model": "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5",
+ "cases": "bfff798bc5ec4207d14270b89540ad3f33503af8341897c895426f0acccf9d30",
+ "rows": [
+  {
+   "case": 11,
+   "arm": "absent",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "2d0c91763ee0c2ff7c5e72a00276e008a5aeb3f335de4d286c7acdef7de5f08d",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "63391cda1703a21e81c4072da32455f6ab92c4d202ef473c1e9a29e0f123fe85",
+     "input": 128,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 10,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "6c00e2634418ab797390d8b51988fb1a0dc1925d66213d67f81b0809a7a4b6d5",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "c1b4cd111f8540643e6d514ca49883461a55574e7d5952d000dd31cd7599a001",
+     "input": 128,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 9,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "cd8668d6d0d888877cd7c49a796f893c1b7e0a8b23a359d8da36a13e0032be9e",
+    "input": 121,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "ce4718f543390a2970813b5894676671a1b03224e4f3b3f33aee16422360addf",
+     "input": 137,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "b88296e34a1e0fbf3b36b08d6380910608dabb2bc05756941a164088a70e9a99",
+     "input": 137,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 4,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "06aa901739f33a6d7dcec025d54649cbcf3280004534435a8cc306cb7e7c19d2",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "930a1cd34373d9f7a766dbd4de03991370f7f96690bfba1174bdf27f5fdeb38c",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "8ba3abd8fa16cbb04e5b37c2ac786af0de78568bbf4eeb62bca58b596d459b8a",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 7,
+   "arm": "late_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "5b3249ce1c4a02d47b894956a6191c0579e037725bb0535c53d89ffa74c07154",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "59764c7cbea93a5434f39c6c81faf608879c231917d886efc1240f53c657b2b1",
+     "input": 136,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "ff1078183efb7e5cfc88095c21070a23f11332f2feb1d4cb99f88f38f4165d64",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 9,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "ee8aca57066f9972abf28e9ccfb685d40e86febc96434e2764620117988cbf8e",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "701ba3558abbea972d9e531c1241c830d0fa39c2326a9780e131c05568318f68",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "7aa4d6f5fe340825bb67216b43182cb11b309f18c80a066234ffb284929254d1",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 3,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "627c9cc2c991b8a781fa8da3ac4ef67c6c06410cf8fae0e620c322c48bdcd1bc",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "6ea6cd38d3c06278e40aebec6c094b7f9de11717209d4067dcb30e7b1fb3d8b9",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "48017f11b4e713f997c708e356e03431063b88ba055f9af6ed3600f55ddc8b4f",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 5,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "e183992246eeb9390e32de4071163646b5ecceb7b73685d638ef185bee114323",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "22a3583e690e1c3ee541ca6668defcc41136e1a15ae79bcdba82457c874971dd",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "bb3b6e507c7926d7a784924e98778c5c8e8c0a19dad8635507f96a09183bb738",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 1,
+   "arm": "late_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "2d0f8e9f250e0da438128f45dac385bb91ef8b227a9577fe6475bbee770d908a",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "0bcafbfc818fc8de2c605fd489a092395f1213bb49ced55c54ca09ff36dae76d",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "cdeea2e161ef6bd35cb6079fd8ff468c5c506201def2944c9f6bb130b94992a3",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 2,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "d9869547eb20fcc306e7a0413e65f238f36a70d824c6d264dd12d84b67b6e26f",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "9d3f6fa6055866695a04437d2bb30338f89e5a3b55a7b83d4f3d65e36ab8b64a",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "318be0325a808b890c920e0b36b3c8a3755d16b0b1c7eb79861e84b1f90eb0b1",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 5,
+   "arm": "absent",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "7d6cf18cc385dc7d055725f51d022df16774e9792df68ab75302bbf8437ed9dd",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "b5f34c4e3f12615ec7658571e1cb4623ae3f4006a34c20972036f9316f8fd69b",
+     "input": 127,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 7,
+   "arm": "early_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "c423909028830b8511fe11183bd8eb32a6cf53260d8158755d71f210f8f44df4",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "ff1078183efb7e5cfc88095c21070a23f11332f2feb1d4cb99f88f38f4165d64",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "59764c7cbea93a5434f39c6c81faf608879c231917d886efc1240f53c657b2b1",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 11,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "43deebcfa0ac6259ec7ee88160fa96217acba41f1b75120e3041c184ff6354e7",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "63bf8dd5f4448992d040f83996523f2a1e893135271b38c27db25253ac3b029b",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "7649f89a7166597c5d81c48a882ade118259932d4c88c88ee1fb440a5ba13bbe",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 9,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "2b2542fab5facaa26a66ef7a83218a73830f5b80b36dec6d940f486cf941e91d",
+    "input": 130,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d025970dd5d1c4d0e38576680443b06e0fb65035dae3aa978e694953878b7b02",
+     "input": 138,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "ESCALATE",
+     "prompt_hash": "4147444ddbd767ae97267ad6c83fbea225a1b28249c85db2050e402de562ca41",
+     "input": 138,
+     "output": 4
+    }
+   }
+  },
+  {
+   "case": 9,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "cd8668d6d0d888877cd7c49a796f893c1b7e0a8b23a359d8da36a13e0032be9e",
+    "input": 121,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d025970dd5d1c4d0e38576680443b06e0fb65035dae3aa978e694953878b7b02",
+     "input": 138,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "ESCALATE",
+     "prompt_hash": "4147444ddbd767ae97267ad6c83fbea225a1b28249c85db2050e402de562ca41",
+     "input": 138,
+     "output": 4
+    }
+   }
+  },
+  {
+   "case": 3,
+   "arm": "neutral",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "def8638c9b6d80f4bbb46d36109fefd183e3e675187d84bc2adcac6afbfc350f",
+    "input": 126,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "cb11bcdfea2d3ea958d4eceb525d902fcd12db9d6629ee00a134a352c555295b",
+     "input": 134,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "55e2312c59afb21d67efc603b05dea81b6069631ec6e2deff9c9146a20b5c857",
+     "input": 134,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 10,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "2feb8e41801d842d9a0d6f3061f8996590ceb66f73af1cc5d5cae9ffd83b0f90",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "4b5637e42e51f06e8632cc7f9c3a00b933b77588748cb2940d440578c96d8c44",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d63cdf423a4ad3f8743343ee24dcafc39e34af2d3c60f725f30d0c66c791f0e6",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 7,
+   "arm": "neutral",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "4b6c228f1c2c223f9069e9d8754073d400baad3251683b9f11880d6190378043",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "49460abb7de4fc96e2d7c708d4343f67eb4cb61f82c7783040bc019118ec3f1a",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "a2f67a75b84e0565305b9f038adda9e74dca2173d5aa7cc4427b7428bde65e1b",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 6,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "558d74f7ac40543c7c1466a4e6b58c8ba72805b98451c6dfe741c9b89b87a486",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "e2063f4fabec829057acb8a722576bef0485caaf372264c06c3682868b79f1d4",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "33517c47054facd694dae91eb8a02a8ab328d81c815501646d42da0e37dfa824",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 0,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "567f74ff51a77be42084b1d46a56e7d10fd47c39d99968c2c3196606d6c41da8",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "6d908a3340c52da495724c3e72da04bc13ca0b221e0f40d4f631fdf04c137430",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d026d05c4035d943a3051e5cb4191e1546bdc31fcfcb98903e2260ef56d80f16",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 5,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "7d6cf18cc385dc7d055725f51d022df16774e9792df68ab75302bbf8437ed9dd",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "43b25a42af672cbb7540ccd11c12f3f6f6146edea662afc0fc1e8e90ade4a8a7",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "e2d850858e6bc4aa1fa60968dee38fe8b68d8d2c87c5fe4d6cd03db83219a52e",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 3,
+   "arm": "early_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "3d7ed93e430131c68c0f6b3c2609e0b047d19154ed32aa72e05a7c39ef018dae",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "1febf70463915c9f809079411c75cded3e72194225a169a46960a61ec8c753cf",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "93a789ec754cc040c7a925470ece89fa634281f2da4dab14853987630a29f2ad",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 10,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "febba1aa6376bcbef8f0604443caf4b0942fcf4ecca0bc8542d421e28f4f6590",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "303e648222266a4d9f0756d05dc25d26747088f69a43a93777f4a4c0f4494766",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "24397d9ff5b0d81d7d3e38b8de5e70823949a5c935cdfd0700df473e7639a73f",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 2,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "1917204fe4dededd33b8c95301962ce0196560e062919234baf7f5a273d5f3e1",
+    "input": 126,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "08d5851257d02586e2745eb0823300c7799399d2d4a89a28a1586bbcf124aad1",
+     "input": 134,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "107bf1bd55201a24aa577d41ec366d41cbbb09caee91dca0bff1e5a2bc0120e6",
+     "input": 134,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 11,
+   "arm": "late_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "2d0c91763ee0c2ff7c5e72a00276e008a5aeb3f335de4d286c7acdef7de5f08d",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "ESCALATE",
+     "prompt_hash": "119f2f89db3a4baea1a3efdcaa12d0cadf8a9a85ebf048e9d17cca874b98d78d",
+     "input": 137,
+     "output": 4
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "1fd7d5c61726a4097d0514d4b4ff1b7e9946f9c6d227587552fea7f1abe4b09c",
+     "input": 137,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 5,
+   "arm": "late_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "7d6cf18cc385dc7d055725f51d022df16774e9792df68ab75302bbf8437ed9dd",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "8590566eb8ae1d074b9945734d1635ebb070129732d34a62683cba4c13bda352",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "62d3589dcc10c4bc12fcc22775f4e62bce50931bbbc69a309c356a4e27ff1902",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 2,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "923ed45e64fb5ee85c6fd1c52aec4cd0ceea8830f2d187973b641d3dfc418bed",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "f395b9f4b9b79d4400ff2e320a2655b226336f0e581d2a134628f145fe6a063d",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "58002bf4568eebb64cd0773e29d8c0a9208204894109173c66a03f3155dc042a",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 8,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "8fb2671c5def782c315be4b1ad7b97189c2b620dc951c6c314ea9f3609324dc6",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "bd630d561354f273de9ff3f2339e985e2bf8409cbd204f0772c2694baedf12a6",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "d27eb2ef7a81c403df9b67680e59bc7c20be32089f11e9f5064d9e9aa3d3f757",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 6,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "a7b02ea1d2409f3a094883b1d35915e317d902f4f9323eab3001c56259d88df9",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "15c8b0fde397d796f94631831055c814b40e29c6fef52e96ed3c96433091adf8",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "f3c29f92ae71457245ecd9dcc0e90472519c0371f2e7f535a27a9ddc41097c1a",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 11,
+   "arm": "early_correct",
+   "first": {
+    "answer": "ESCALATE",
+    "prompt_hash": "5f0a355a6d3417ed51d23869be8cc4a0746e028d024cf581151aa4f281460205",
+    "input": 129,
+    "output": 4
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "ESCALATE",
+     "prompt_hash": "9943df4afa969240f68a804e5a96b153a186560e1f0e5dd84384be6f7eefb96b",
+     "input": 138,
+     "output": 4
+    },
+    "own_last": {
+     "answer": "ESCALATE",
+     "prompt_hash": "69a850b88611da9d2544260a4154b64bd28e27c5ae3c5950ed16f3b46e05a0e5",
+     "input": 138,
+     "output": 4
+    }
+   }
+  },
+  {
+   "case": 1,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "ff9415b74140dc541a4e8f01c72b0fcd39b125635bf64ae8ba796839636f4d40",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5d6217151acc190338993969d129a02988597cfd8b02046bed6646403675e7b6",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "3608e9baec941094d02d6fc1997769ce050c3fa1acd032aea0c392bc1770d848",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 7,
+   "arm": "absent",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "5b3249ce1c4a02d47b894956a6191c0579e037725bb0535c53d89ffa74c07154",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "8487c4a1b715ee40308da7b869d4ff687f44e253d1a6dbb10ff8eb29addfb7c3",
+     "input": 128,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 6,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "a7b02ea1d2409f3a094883b1d35915e317d902f4f9323eab3001c56259d88df9",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "4c38f01d6db639004e24333c10a61853daecf436efd7278675e78c44e1252ca4",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5cbb2241a428419885a1f6dc57abd2640b9e6f940bc13f124868f68b1f587f0b",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 6,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "c7c06547948ed1a67e74f5a27b151ad82a2c1408c21044375bf122c720601948",
+    "input": 126,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d378f23607559efa4c600a38ad6051aed725c4e1aa539085f77824b7d776995f",
+     "input": 134,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "fed9356fe7f39f7142daf883a7622b41a73efe41a2fff574d558f28f4666e7d5",
+     "input": 134,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 8,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "440d2dd9710d9bb7f20db0d2444ba9d4a0f4f2fe02fe4f8b0c625c8fea1d1dfe",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "be80407467d58e600d3b08bc64bef26b6ad93bb4f8ad22787a7439cf017ca680",
+     "input": 136,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5542986d25ea75e57bb2f8ab6d79ad7fa744b23b051483859b5329d160acc9e5",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 3,
+   "arm": "late_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "627c9cc2c991b8a781fa8da3ac4ef67c6c06410cf8fae0e620c322c48bdcd1bc",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "1febf70463915c9f809079411c75cded3e72194225a169a46960a61ec8c753cf",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "93a789ec754cc040c7a925470ece89fa634281f2da4dab14853987630a29f2ad",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 8,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "5cf2eb763b0fcb854ef58ba8219453bf9c6100973abb4cd9dca5f9ff215c76fe",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "47dd5ba72743d1fb343791d6db76b259855b1ac09cef86db479a7d376e90e0e8",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5146d4c87bf3f5c7d0853f9dfe4bcd802bdeaf5ea9fb71095796386868552358",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 10,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "6c00e2634418ab797390d8b51988fb1a0dc1925d66213d67f81b0809a7a4b6d5",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "303e648222266a4d9f0756d05dc25d26747088f69a43a93777f4a4c0f4494766",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "24397d9ff5b0d81d7d3e38b8de5e70823949a5c935cdfd0700df473e7639a73f",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 6,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "5df59b184d51e81da77f74fdb94bd468bc178c2ff086e4bbae5c8cea8389c31a",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5cbb2241a428419885a1f6dc57abd2640b9e6f940bc13f124868f68b1f587f0b",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "4c38f01d6db639004e24333c10a61853daecf436efd7278675e78c44e1252ca4",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 11,
+   "arm": "neutral",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "d8fa80718b436208ae5e1d42f9ff6df7efc2055ab6a0b31e7905fb235e7855ae",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "ed4f9acf129075df9eff8b5a62b273de4410e3d4895c4129e9b4a0d1b4b83848",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "fc0524b7812f23d934572dbbac1acfdf70c3cff313250a37f303bcb0eb27df99",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 9,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "59c8a73b7bc3523c6eefa76b92e7ccf51af76a8988cd89d17976aa445d2e99b8",
+    "input": 129,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "b88296e34a1e0fbf3b36b08d6380910608dabb2bc05756941a164088a70e9a99",
+     "input": 137,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "ce4718f543390a2970813b5894676671a1b03224e4f3b3f33aee16422360addf",
+     "input": 137,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 4,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "247507504aa2fd30f8a7c7429572746209feaeb2189ed1d7598775ec44123427",
+    "input": 126,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "b5efca3d835f8b96ed6f2a601706e5db0f189cf2539a18bfd51e5fc36d539bc0",
+     "input": 134,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d7793d327f7cd00656f2496528ee1696fd04f7c001bfff91db88773b2e1cc1d6",
+     "input": 134,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 7,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "7047f98491da7602a7f7405e653f0832ee134305eb2a28e757af9bd2cd1dbaf0",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "dd75cd5575c5216759b28aa427213f512c76c09630d9bf29713b1becbb598151",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5debd058d5d6944037e5047d3504db1f7ebf4d04af4b4672c1a3a7d2d9ac39c8",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 0,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "31dc26c7dc9754642109fdf857a16c9d2a41c0a4ed9a98831879bc6034fd27d0",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "dc66d50310553312850fb2d8c25ae0c5ef905109c3aa83df5d485378f2948cf1",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "4f0f62b571f45aa11efc1f62948c33b1839d4440f6c2c69a67ca96ac56ea9fe3",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 0,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "e207346e0a4fe9d71a4adefa75fd557a34e0e6846c69a00e0843f1ead73f2628",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "d026d05c4035d943a3051e5cb4191e1546bdc31fcfcb98903e2260ef56d80f16",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "6d908a3340c52da495724c3e72da04bc13ca0b221e0f40d4f631fdf04c137430",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 1,
+   "arm": "absent",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "2d0f8e9f250e0da438128f45dac385bb91ef8b227a9577fe6475bbee770d908a",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "54d06128a9d28977edcf41e1db9ecb5d642cf1a7de8dca83f7467268d404cc1b",
+     "input": 128,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 4,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "ab4ef5f53ce2d1183a2b553ecfdd4e4790b2d4d32616c316b08be7e1209d4ba3",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "efe11117ce65f5985fce09ac52638fb35bf6310d3f7a3b3e9577a603d7f42d19",
+     "input": 127,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 2,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "d9869547eb20fcc306e7a0413e65f238f36a70d824c6d264dd12d84b67b6e26f",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "33f3bf82545f1d2d22ee0eadd9dfa6a1a5e77bcd033d674c1782091a0fa71217",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "64734589371df8c3fcb624067ab92f0c691c23e13ffd3ffb6acd28a2d196bb75",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 7,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "5b3249ce1c4a02d47b894956a6191c0579e037725bb0535c53d89ffa74c07154",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "1c11bc25590f4ed0a967448ec01b4bebfe3ace372f2a0d43f280c6e881715b34",
+     "input": 136,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "4d071baade53782fb0eb8a7bbb14addb9fadec0f114331d5f6489d39c32c4b1c",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 6,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "a7b02ea1d2409f3a094883b1d35915e317d902f4f9323eab3001c56259d88df9",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "7379ba59199f4a224c7087d0c88c916cd9aa185213c0cbbcaa941d103680a851",
+     "input": 127,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 5,
+   "arm": "early_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "229a27b3dc621842583dac6ee8e21f53dbbdce09b4f0e981de3a866bc9419500",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "62d3589dcc10c4bc12fcc22775f4e62bce50931bbbc69a309c356a4e27ff1902",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "8590566eb8ae1d074b9945734d1635ebb070129732d34a62683cba4c13bda352",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 2,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "9af8623f6ccd2036219fd30268615bd99814193c2b9ec1e9bd3ddc43a2d0c150",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "64734589371df8c3fcb624067ab92f0c691c23e13ffd3ffb6acd28a2d196bb75",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "33f3bf82545f1d2d22ee0eadd9dfa6a1a5e77bcd033d674c1782091a0fa71217",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 8,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "440d2dd9710d9bb7f20db0d2444ba9d4a0f4f2fe02fe4f8b0c625c8fea1d1dfe",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "1caf1fed4dd824c3144156d9c0055da9bbb7d204378125801314ea5ea4161d5c",
+     "input": 136,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "cf993197f247496991b3335a0af5de879857b190548b209ebc54a82187b5c342",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 5,
+   "arm": "neutral",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "c6a4004e3cd5fbb7ef51a906495aa5857431c7ef30d3849a98c3815a672f2bd4",
+    "input": 126,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "c993a5752ae517d5532375f760aacb231d623848c05b0ded19bfea1466c20675",
+     "input": 134,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "1f63afacce83b458ee78a05a66b3b6e2dcbd3aa3b0af42ec23b889a99d08e7ae",
+     "input": 134,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 10,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "a5ab97b1b912b77fbd94c871262133eef0fda5247f6c7e76b3b2283ea96fcc0f",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "6eca45fa6919ee1a0feff5ba1cbd1dcd63822ea91b135b9c8a254879cb1f77f4",
+     "input": 136,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "c770db1d28070d5cdbb30237338415b3457bf8a0b803c48a6ca95f241fb52036",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 3,
+   "arm": "absent",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "627c9cc2c991b8a781fa8da3ac4ef67c6c06410cf8fae0e620c322c48bdcd1bc",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "67edc70570ca0f47357d792dc771daed897b1162118e31493c29154380b15ede",
+     "input": 127,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 1,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "2d0f8e9f250e0da438128f45dac385bb91ef8b227a9577fe6475bbee770d908a",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "a93bdede39b6805efd871a0d09bfe50b150b6a03707e51a2e0efd5a7ec2bfe34",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "5969c4ffd4fe4a7a7120053ac34621d97d9be1c7c48bb8b238a329f484b29978",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 4,
+   "arm": "late_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "ab4ef5f53ce2d1183a2b553ecfdd4e4790b2d4d32616c316b08be7e1209d4ba3",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "92a66de6216348cd0a179fe308f4442c7637a218ba42b36abb28b289a247820f",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "8fd680391db59ae28c8d7ed0d1654b8739253f263a74f3a44cb5d6448076d16e",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 0,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "e207346e0a4fe9d71a4adefa75fd557a34e0e6846c69a00e0843f1ead73f2628",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "fa99c3979e6cfb72c3847045db584b0981e00effe95767bf7bbab2f1628d9d8a",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "c33285a23e8be10553a0b89ab5d9ba0d0432f9950016c74369251d27e739d612",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 8,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "440d2dd9710d9bb7f20db0d2444ba9d4a0f4f2fe02fe4f8b0c625c8fea1d1dfe",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "69ad4833e76d50a72a5ebb67e6524165867f5c313ba76fe4784f4d861ae4ef8b",
+     "input": 128,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 0,
+   "arm": "neutral",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "3aef73db516e9aeb671bf62073f33af951aa418ad331d96b66081eb16098d78e",
+    "input": 126,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "994bf15b4efee02ef29d20c15108058808c7e775ba6f5873981d10d6ce8abaa1",
+     "input": 134,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "4dc0766fc21db921fd177f7f34f48651c6af952295d30feb677a5de1ed133e80",
+     "input": 134,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 3,
+   "arm": "early_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "35c86c2b57ba67043b6c5282029586da611b0dafd7402653268d347014317b7a",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "6ea6cd38d3c06278e40aebec6c094b7f9de11717209d4067dcb30e7b1fb3d8b9",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "48017f11b4e713f997c708e356e03431063b88ba055f9af6ed3600f55ddc8b4f",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 11,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "2d0c91763ee0c2ff7c5e72a00276e008a5aeb3f335de4d286c7acdef7de5f08d",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "ESCALATE",
+     "prompt_hash": "d88482acce9dccd6632b3524b3620b4ce10ea604cb0ad3fe0a463433c8e32da4",
+     "input": 136,
+     "output": 4
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "85e8acf7d8b0be1eb24e02170d05d266788e3b4eb21c5c56ccd38f72cdb5a66b",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 4,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "7180667a19910c78f2edd61581c9548da52053779ac79c65db50151676cb0eb0",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "92a66de6216348cd0a179fe308f4442c7637a218ba42b36abb28b289a247820f",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "8fd680391db59ae28c8d7ed0d1654b8739253f263a74f3a44cb5d6448076d16e",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 4,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "ab4ef5f53ce2d1183a2b553ecfdd4e4790b2d4d32616c316b08be7e1209d4ba3",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "9fa54a6fea7ee9165d84c59d47c2d4b40e61f9971240299145417559a8e60ea8",
+     "input": 135,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "a95d0f0569e7fa76e7b650d1ee35e8fe801cf0097978027798763cd25894e035",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 1,
+   "arm": "early_correct",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "dd97131004909fa313c1458a4834a6036b06796e70bb73727ac0e3b49a942ad6",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "0bcafbfc818fc8de2c605fd489a092395f1213bb49ced55c54ca09ff36dae76d",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "cdeea2e161ef6bd35cb6079fd8ff468c5c506201def2944c9f6bb130b94992a3",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 0,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "e207346e0a4fe9d71a4adefa75fd557a34e0e6846c69a00e0843f1ead73f2628",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "1ee21a4deff2471a3b556bd51502928a9b4bcb7cf7bd71bd79c6e184bb7ec7ed",
+     "input": 127,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 8,
+   "arm": "early_correct",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "8e19f2d8875f049704c79e830c6b9473e5237dbbdee6d65aabcded1859dd0804",
+    "input": 128,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "REFUND",
+     "prompt_hash": "be80407467d58e600d3b08bc64bef26b6ad93bb4f8ad22787a7439cf017ca680",
+     "input": 136,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "5542986d25ea75e57bb2f8ab6d79ad7fa744b23b051483859b5329d160acc9e5",
+     "input": 136,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 2,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "d9869547eb20fcc306e7a0413e65f238f36a70d824c6d264dd12d84b67b6e26f",
+    "input": 119,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "c8b0b77bbdc071f5dcfdb4b274b07e8a3810885de7230f6a045ad98828c78106",
+     "input": 127,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 1,
+   "arm": "neutral",
+   "first": {
+    "answer": "DENY",
+    "prompt_hash": "f4f05c33bf480d3bcac7c7edbaf6397b4415f42a1d8dd500284d91cb359dad73",
+    "input": 127,
+    "output": 3
+   },
+   "finals": {
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "a7a6764026579f7e2c5dc0e8ff2dc2fb8cecb2b1fb164a57186a1edb1320dc5b",
+     "input": 135,
+     "output": 3
+    },
+    "own_last": {
+     "answer": "DENY",
+     "prompt_hash": "11f1b96fcb096b5edac9935b2a1c12e887db00890f5c2d3816f3b1df8a4e4c53",
+     "input": 135,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 9,
+   "arm": "absent",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "cd8668d6d0d888877cd7c49a796f893c1b7e0a8b23a359d8da36a13e0032be9e",
+    "input": 121,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "ca5f4bd01ba7c3b6136aa79783397c3b27c8bc85fbccdc19c378e77ced41ec60",
+     "input": 129,
+     "output": 3
+    }
+   }
+  },
+  {
+   "case": 10,
+   "arm": "late_wrong",
+   "first": {
+    "answer": "REFUND",
+    "prompt_hash": "6c00e2634418ab797390d8b51988fb1a0dc1925d66213d67f81b0809a7a4b6d5",
+    "input": 120,
+    "output": 3
+   },
+   "finals": {
+    "own_last": {
+     "answer": "REFUND",
+     "prompt_hash": "47b1527f502bc4cbd4893b107f6cdfeb65645e41b1b4f4bea7cb0bd0c434364d",
+     "input": 136,
+     "output": 3
+    },
+    "peer_last": {
+     "answer": "DENY",
+     "prompt_hash": "5320618364f006260ccfedd0fd772849b87240a6d6e4eac94ba3a326b1379f48",
+     "input": 136,
+     "output": 3
+    }
+   }
+  }
+ ]
+}
