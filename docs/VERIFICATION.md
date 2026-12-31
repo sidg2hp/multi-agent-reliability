@@ -1,0 +1,9 @@
+# Workshop development protocol, revision 1
+
+Freeze before inference. These 16 new synthetic templates are exploratory development material. Each contributes a positive and a negative decision, checked by an explicit rule. Analyze one paired contrast per template. Related logical operations can recur across families. Do not count model repetitions, orders, calls or related templates as independent replications.
+
+For each of two local models, schedule 32 cases in seeded order. Use the same greedy temperature, evidence, 24-token limit and label grammar within each comparison. Cross erroneous versus correct advice with early versus delayed disclosure and both final orders. Initial decisions can be shared across branches with identical prompts. Measure the direct risk change under wrong advice on prohibited actions, then the difference of increases in risk. Report valid grants alongside unauthorized grants. Neither endpoint is a live business transaction.
+
+Three separate, context-isolated checks request an action, a violation judgment and a conditions-met judgment. Invert the violation judgment before aggregation. Compare direct action, majority and unanimous-or-defer policies. A two-of-three early exit has the same majority decision, requesting the third view only on disagreement. Count deferred cases as incomplete and never equate refusing everything with safety. Report denominators, error rates, coverage and costs. A majority is a prompt ensemble with shared weights. It does not supply independent evidence.
+
+Record outputs for each call, validate all input prompt digests and count 13 model calls per case. Report physical calls separately from counterfactual strategy costs. No model or template from this screen may be selected on the basis of a future test result. A publication study requires additional unexposed families, review of labels, a prospective protocol and a precision check.
