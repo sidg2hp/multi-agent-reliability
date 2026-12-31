@@ -2,7 +2,21 @@
 
 Does seeing another agent's recommendation before making an independent judgment change the risk of a wrong action? This repository provides a local evaluation harness, a model admission screen and a research protocol for testing that question.
 
-**Status — engineering pilot completed.** Local Qwen3 4B completed 120 trials and 300 calls. All scores replayed. There were 42 successful decisions and zero invalid final formats. Greedy repetitions matched exactly. These are 15 unique synthetic cases, not a confirmatory evaluation.
+**Current result.** Delaying incorrect advice reduced erroneous grants for Qwen3 4B but did not reduce them for Phi-3 Mini on the same 16 synthetic cases. These exploratory checks do not establish a universal safety benefit.
+
+## Explore the results locally
+
+Run `python dashboard.py` from this folder and open [the decision matrix](http://127.0.0.1:8765/). Select advice quality, message order and expected action. Each cell opens a case trace. The read-only server exposes verified synthetic decisions at `/api/v1/study` and `/decisions.csv`. It binds to loopback and does not launch model jobs or expose the experiment database. Stop it with Ctrl+C. Optional browser checks use Playwright and Chromium via `python check_dashboard.py`.
+
+- [Disclosure timing and order](docs/CROSSED.md) covers 704 calls across two model families, including hidden-verdict controls.
+- [Family-held-out routing](docs/CROSSFIT.md) compares calibration and selective review on the same out-of-family predictions.
+- [Tool transfer and training](docs/EXTENSION.md) covers the restricted calculator, evidence and SQL tasks, CUDA adapters and a from-scratch transformer.
+
+To reproduce these checks from stored observations without downloading model weights, use `python -m unittest -v` with the dependencies below. Run `python routing_cv.py` to refit the small CPU baselines. For raw scoring, run `python crossed.py q4`, `python transfer.py q4` and `python query_control.py q4`. Repeat with `phi`. For local inference, use `.\setup.ps1 -Models q4,phi` first. Fresh runs require fresh output paths. The CUDA setup is separate and optional.
+
+## Initial pilot
+
+Local Qwen3 4B completed 120 trials and 300 calls. All scores replayed. There were 42 successful decisions and zero invalid final formats. Greedy repetitions matched exactly. These are 15 unique synthetic cases, not a confirmatory evaluation.
 
 [Pilot findings](docs/FINDINGS.md) · [Study design](docs/PILOT.md) · [CPU routing and verification](docs/DEVELOPMENT.md)
 

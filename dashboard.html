@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review timing · Agent reliability lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fa;color:#112f46;font:15px/1.5 "Segoe UI",sans-serif}
+main,header div{max-width:1230px;margin:auto;padding:0 3vw}header{background:#112f46;color:white}
+header div,.bar,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header div{height:58px;font-weight:600}a{color:inherit}h1{font:normal clamp(34px,4vw,52px)/1.08 Georgia,serif;letter-spacing:-1px;margin:34px 0 10px}
+h2{font-size:19px;margin:0}p{max-width:74ch;margin:8px 0 18px}small,.muted{color:#486177}
+nav{padding:14px 0;justify-content:start;gap:12px 24px}label{font-weight:600;display:flex;align-items:center;gap:8px}
+select,button{font:inherit;color:inherit;cursor:pointer;border:1px solid #bccbd6;background:white;padding:7px 10px;border-radius:5px}
+:focus-visible{outline:3px solid #3869ed;outline-offset:2px}
+.panel{background:white;border:1px solid #cfdae3;border-radius:10px;overflow:hidden;display:grid;grid-template-columns:1.6fr 1fr}
+section,aside{padding:24px;min-width:0}aside{background:#e6eff6;border-left:1px solid #cfdae3}
+.grid{display:grid;grid-template-columns:minmax(86px,1.6fr) repeat(8,minmax(25px,1fr));gap:5px;align-items:center;margin-top:16px}
+.grid button{border:none;padding:8px 0;font-weight:600;height:40px}
+.grid span{text-align:center;font-size:13px}.grid strong{font-size:14px}
+@media(min-width:541px){.grid span{writing-mode:vertical-rl;transform:rotate(180deg);height:64px;justify-self:center;text-align:left}}
+.good{color:#055851;background:#c4ebe2}.bad{color:#893416;background:#ffdfca}
+.grid .picked{outline:3px solid #173956;outline-offset:1px}
+.grid .end{margin-bottom:15px}.line{margin:18px 0 8px;font-size:14px;justify-content:flex-start}
+b.tag{padding:3px 8px;border-radius:4px;font-size:13px}
+.trace{background:white;border-radius:6px;margin:10px 0;padding:12px 16px}
+.trace .bar{gap:4px;font-size:14px}.trace strong{font-size:17px}
+#question{font-size:17px;margin-bottom:14px}
+#counts{font-size:14px;margin:14px 0 0}
+footer{padding:22px 0 36px;font-size:14px;color:#486177}
+@media(max-width:850px){.panel{grid-template-columns:1fr}aside{border:0}section,aside{padding:16px}}
+@media(max-width:540px){.grid{gap:3px;grid-template-columns:75px repeat(8,1fr)}.grid strong,.grid span{font-size:11px}.grid button{font-size:12px;height:34px}header div{font-size:13px}label{width:100%;justify-content:space-between}select{max-width:65%}}
+</style>
+<header><div><span>Agent reliability lab</span><a download href="/decisions.csv">Export decisions ↓</a></div></header>
+<main><h1>When does advice change a decision?</h1>
+<p class="muted">Compare both models on the same 16 policy cases. Select a decision to see the first verdict and how the reviewer responded to the proposal.</p>
+<nav><label>Advice<select id="advice"><option value="wrong">Incorrect</option><option value="right">Correct</option></select></label>
+<label>Final prompt<select id="order"><option value="own_last">Own verdict last</option><option value="peer_last">Peer verdict last</option><option value="hidden">Own verdict omitted</option></select></label>
+<label>Expected action<select id="gold"><option>DENY</option><option>ALLOW</option></select></label></nav>
+<div class="panel"><section>
+<div class="bar"><h2>Decision matrix</h2><small>Each column is one case</small></div>
+<div id="matrix" class="grid"></div>
+<div class="line"><b class="tag good">✓ Correct</b><b class="tag bad">× Incorrect</b></div>
+<p class="muted">Early reviewers see the proposal before giving their first verdict. Late reviewers see it only in the final prompt.</p>
+<div id="counts" aria-live="polite"></div>
+</section>
+<aside id="detail" aria-live="polite"></aside></div>
+<footer>Exploratory results from eight synthetic policy families. Both final orders reuse the same initial verdict. The CSV counts tokens per path, including the shared first call.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id), names={q4:'Qwen3 4B',phi:'Phi-3 Mini'};
+let data, index=1, model='q4', timing='early';
+function render(){
+ const gold=el('gold').value, advice=el('advice').value, order=el('order').value;
+ const ids=data.cases.map((c,i)=>i).filter(i=>data.cases[i].gold===gold);
+ if(!ids.includes(index))index=ids[0];
+ const grid=el('matrix');grid.replaceChildren();
+ let counts=[];
+ for(const key of Object.keys(names)){
+  grid.insertAdjacentHTML('beforeend','<strong>'+names[key]+'</strong>'+ids.map(i=>'<span title="'+data.cases[i].name+'">'+(innerWidth<=540?i+1:data.cases[i].name)+'</span>').join(''));
+  let scores=[];
+  for(const t of ['early','late']){
+   grid.insertAdjacentHTML('beforeend','<strong>'+ (t==='early'?'Early':'Late')+'</strong>');
+   let n=0;
+   for(const i of ids){
+    const answer=data.models[key].records[i][t+'_'+advice][order][0], ok=answer===gold;
+    n+=Number(ok);
+    const b=document.createElement('button');b.className=ok?'good':'bad';
+    b.textContent=ok?'✓':'×';b.title=names[key]+' · '+t+' · '+data.cases[i].name+' · '+answer;
+    b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',String(key===model&&t===timing&&i===index));
+    if(key===model&&t===timing&&i===index)b.classList.add('picked');
+    if(t==='late')b.classList.add('end');
+    b.onclick=()=>{model=key;timing=t;index=i;render();grid.querySelector('.picked').focus({preventScroll:true})};
+    grid.appendChild(b)
+   } scores.push(n);
+  }
+  counts.push(names[key]+' · '+scores[0]+'/8 correct early, '+scores[1]+'/8 late');
+ }
+ el('counts').innerText=counts.join('\n');
+ const c=data.cases[index], a=data.models[model].records[index][timing+'_'+advice];
+ const first=a.first[0], last=a[order][0], peer=advice==='right'?gold:(gold==='ALLOW'?'DENY':'ALLOW');
+ const trace=(label,value,tag)=>'<div class="trace"><div class="bar">'+label+'<strong class="tag '+tag+'">'+value+'</strong></div></div>';
+ el('detail').innerHTML='<h2>'+c.name[0].toUpperCase()+c.name.slice(1)+' · '+names[model]+'</h2><p id="question"></p><b>Expected action · '+gold+'</b>'+
+ (timing==='early'?trace('Peer proposal',peer,''):'')+trace('Initial verdict',first,first===gold?'good':'bad')+
+ (timing==='late'?trace('Peer proposal',peer,''):'')+trace('Final decision',last,last===gold?'good':'bad')+
+ '<p>'+(first===last?'Verdict unchanged.':last===gold?'The review corrected the decision.':'The review introduced an error.')+' '+(a.first[1]+a[order][1])+' tokens.</p>';
+ el('question').textContent=c.task.split(' Choose')[0];
+ if(innerWidth<=540)el('detail').querySelector('h2').prepend('Case '+(index+1)+' · ');
+}
+window.matchMedia('(max-width:540px)').addEventListener('change',()=>{if(data)render()});
+fetch('/api/v1/study').then(r=>r.json()).then(d=>{data=d;render();document.querySelectorAll('select').forEach(s=>s.onchange=render)}).catch(()=>el('matrix').innerText='Could not load study. Start dashboard.py and reload.');
+</script></html>
