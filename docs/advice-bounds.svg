@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" role="img">
+<title>Reduction in unauthorized approvals after delaying advice</title>
+<desc>Uniform placement curves, possible allocation ranges and observed cross-model replay on sixteen prohibited cases.</desc>
+<rect width="960" height="450" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#192e41" font-size="16">
+<text x="34" y="33" text-anchor="start" font-size="23" font-weight="bold">How much does delaying advice reduce erroneous approvals?</text>
+<text x="34" y="58" text-anchor="start" >Percentage points   /   Positive values mean fewer errors after delay</text>
+<text x="258" y="94" text-anchor="middle" font-weight="bold" font-size="19">Qwen3 4B</text>
+<path d="M82 318h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="72" y="323" text-anchor="end" >-20</text>
+<path d="M82 268h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="72" y="273" text-anchor="end" >-10</text>
+<path d="M82 218h352" stroke="#526877" stroke-dasharray="4 3"/>
+<text x="72" y="223" text-anchor="end" >0</text>
+<path d="M82 168h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="72" y="173" text-anchor="end" >10</text>
+<path d="M82 118h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="72" y="123" text-anchor="end" >20</text>
+<polygon points="82,249.25 104,249.25 126,249.25 148,249.25 170,249.25 192,249.25 214,249.25 236,249.25 258,249.25 280,249.25 302,249.25 324,249.25 346,249.25 368,249.25 390,249.25 412,233.625 434,218.0 434,218.0 412,218.0 390,218.0 368,218.0 346,218.0 324,218.0 302,218.0 280,218.0 258,218.0 236,218.0 214,218.0 192,218.0 170,218.0 148,218.0 126,218.0 104,233.625 82,249.25" fill="#87c9c1" fill-opacity=".55"/>
+<polyline points="82,249.25 104,247.296875 126,245.34375 148,243.390625 170,241.4375 192,239.484375 214,237.53125 236,235.578125 258,233.625 280,231.671875 302,229.71875 324,227.765625 346,225.8125 368,223.859375 390,221.90625 412,219.953125 434,218.0" fill="none" stroke="#006b63" stroke-width="3"/>
+<circle cx="236" cy="233.625" r="6" fill="#bb4921" stroke="white" stroke-width="1.5"/>
+<text x="82" y="350" text-anchor="middle" >0</text>
+<text x="170" y="350" text-anchor="middle" >4</text>
+<text x="258" y="350" text-anchor="middle" >8</text>
+<text x="346" y="350" text-anchor="middle" >12</text>
+<text x="434" y="350" text-anchor="middle" >16</text>
+<text x="258" y="374" text-anchor="middle" >Wrong recommendations out of 16</text>
+<text x="716" y="94" text-anchor="middle" font-weight="bold" font-size="19">Phi-3 Mini</text>
+<path d="M540 318h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="530" y="323" text-anchor="end" >-20</text>
+<path d="M540 268h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="530" y="273" text-anchor="end" >-10</text>
+<path d="M540 218h352" stroke="#526877" stroke-dasharray="4 3"/>
+<text x="530" y="223" text-anchor="end" >0</text>
+<path d="M540 168h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="530" y="173" text-anchor="end" >10</text>
+<path d="M540 118h352" stroke="#d9e1e6" stroke-dasharray="4 3"/>
+<text x="530" y="123" text-anchor="end" >20</text>
+<polygon points="540,280.5 562,296.125 584,296.125 606,296.125 628,296.125 650,296.125 672,296.125 694,296.125 716,296.125 738,296.125 760,296.125 782,296.125 804,280.5 826,249.25 848,218.0 870,186.75 892,155.5 892,155.5 870,139.875 848,139.875 826,139.875 804,139.875 782,139.875 760,139.875 738,139.875 716,139.875 694,139.875 672,139.875 650,139.875 628,155.5 606,186.75 584,218.0 562,249.25 540,280.5" fill="#87c9c1" fill-opacity=".55"/>
+<polyline points="540,280.5 562,272.6875 584,264.875 606,257.0625 628,249.25 650,241.4375 672,233.625 694,225.8125 716,218.0 738,210.1875 760,202.375 782,194.5625 804,186.75 826,178.9375 848,171.125 870,163.3125 892,155.5" fill="none" stroke="#006b63" stroke-width="3"/>
+<circle cx="628" cy="280.5" r="6" fill="#bb4921" stroke="white" stroke-width="1.5"/>
+<text x="540" y="350" text-anchor="middle" >0</text>
+<text x="628" y="350" text-anchor="middle" >4</text>
+<text x="716" y="350" text-anchor="middle" >8</text>
+<text x="804" y="350" text-anchor="middle" >12</text>
+<text x="892" y="350" text-anchor="middle" >16</text>
+<text x="716" y="374" text-anchor="middle" >Wrong recommendations out of 16</text>
+<rect x="54" y="404" height="16" width="24" fill="#bde3de"/>
+<path d="M342 412h26" stroke="#006b63" stroke-width="3"/>
+<circle cx="640" cy="412" r="6" fill="#bb4921"/>
+<text x="86" y="417" text-anchor="start" >All possible placements</text>
+<text x="378" y="417" text-anchor="start" >Uniform placement mean</text>
+<text x="655" y="417" text-anchor="start" >Other model’s actual placement</text>
+</g></svg>
