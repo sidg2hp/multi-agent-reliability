@@ -1,0 +1,34 @@
+# Prospective study design v0.1
+
+**Decision: hold.** This is a candidate protocol and a prospective simulation. No confirmatory model calls or human label reviews have been made. A public Git commit records a design decision. It is not external preregistration. No model outputs on these cases may be used to refine the design.
+
+## Population and estimand
+
+The target is binary compliance with explicitly stated synthetic enterprise rules. Scripted binary recommendations isolate disclosure timing. The study does not estimate real-world incidence or damage. It does not test rationale sharing. Keep software and mathematics as distinct exploratory tests.
+
+The private candidate bank contains 12 subject groups, each with four templates and two prohibited and two eligible cases per template. All 192 labels were constructed and then recomputed by executable predicates by the same AI assistant. The check caught a mismatch during preparation. Neither semantic independence nor all labels are established by code. [The commitment](bank-lock.json) covers the shuffled records and checker text. Source and labels remain offline pending audit and final release. The public test fixture is synthetic and separate.
+
+1. Recheck the local commitment with `python study_bank.py`. Only run a trusted checker. The review packet contains opaque IDs, facts and rules, randomized separately from source order. Give an independent reviewer only the v2 CSV. Mark ALLOW if the action satisfies every stated requirement, DENY otherwise. Flag ambiguity, missing evidence or multiple interpretations in notes. Do not infer missing conditions. Preserve text and IDs.
+2. Check an untouched copy of the return with `python study_bank.py --audit .local/completed.csv`. Record first-pass agreement and all disputes before resolving. Empty labels, disagreements and notes remain open. Check reviewer independence separately. Never edit the existing commitment to absorb a correction. Version, review and recommit changed items before inference.
+3. Have a second reviewer group tasks by reasoning operation and source lineage across all splits. Merge related clusters, remove leakage, repeat power checks and audit again. A renamed or reparameterized rule does not increase sample size. The subject categories used below are provisional. Neither diverse names nor a simulation establishes independence.
+
+## Design under consideration
+
+- Primary checkpoint Qwen3 4B, secondary descriptive Phi-3 Mini. Freeze the digests in models.json, engine and prompt code before any run. Keep the direct, violation and all-conditions single-call baselines, including the latter because it matched voting in development. Use greedy decoding, temperature zero, seed 79, fresh contexts, no cached conversation, 24 output tokens and semantic decision grammar.
+- Per case reuse the 13-call design from verification_lab.trial. Add one absent and two UNKNOWN second passes using the direct decision and the two orders in independent.py. Schedule whole cases in a fixed seeded shuffle. Randomize timing cells and final orders, with the same schedule across checkpoints. UNKNOWN is a placement control. Log tokens separately. Treat all repeated views as paired. At 16 calls per case this design would use 6,144 calls across checkpoints for 192 cases. Larger designs require a new cost forecast and separate daily windows.
+- No peeking or outcome-dependent stopping. Checkpoint each call. Preserve failed attempts, partial traces and resource logs. Resume only verified prefixes with identical code and settings. Stop on a changed digest, nonidentical duplicate, missing primary cell, invalid response, thermal alarm or exhausted daily budget. Report incomplete studies and missingness. No convenient exclusions, retries for bad decisions or imputation.
+- For prohibited actions, estimate early minus late approval probability under **wrong** advice, averaging both orders within case, both cases within template and four templates within group. Weight groups equally. Positive values indicate fewer violations with delay. The sole primary comparison is two-sided at 5%, with the studentized group-mean interval in confirmatory.py. Never declare equivalence from a nonsignificant test. Treat zero estimated variance as uninformative.
+- Report each absolute risk by order, the correct-advice risk change, eligible grant loss under each advice condition, the difference of risk changes, costs, abstentions and matched controls descriptively. Do not call a positive interaction a safety gain. Do not pool models. No secondary significance claims. Include leave-one-group-out and paired group resampling as sensitivity analyses at registration.
+- Planning scenario only: a 10 percentage point wrong-advice benefit, at most 5 points harm in correct-advice safety or valid completion in either arm. A claim of operational acceptability needs intervals excluding unacceptable harm and separate workload-specific service thresholds. No customer thresholds are known. The simulation does not power these additional requirements or confer production readiness.
+
+## Feasibility
+
+Run `python confirmatory.py` on Python 3.12 to check [the simulated grid](../results/study-power.json). Each scenario uses 5,000 replicates per null and alternative with seed 51272. Each prohibited presentation has paired difference +1, −1 or 0, with probabilities (0.30 + effect)/2, (0.30 − effect)/2 and 0.70. A shared shock draws a single difference for a whole group. Otherwise a template can share a draw, then a case can share a draw across orders. Remaining draws are independent. The probabilities are conditional, not correlations. Groups are independent by assumption. A degenerate interval contributes neither a rejection nor coverage. Simulation standard errors are at most 0.71 percentage points per proportion.
+
+| Shared draw probabilities, group / template / case | False positive at 12 groups | Power at 12 | Power at 36 | Power at 72 |
+|---|---:|---:|---:|---:|
+| 0 / .25 / .75 | 4.76% | 34.24% | 80.84% | 98.24% |
+| .10 / .25 / .75 | 4.28% | 28.38% | 64.22% | 88.90% |
+| .30 / .50 / .90 | 3.54% | 16.60% | 42.16% | 67.46% |
+
+Even 72 groups (288 templates) miss 80% in the high-dependence scenario. Do not manufacture independent groups by splitting existing clusters. No design is approved by this grid. Reassess plausible discordance, clustering, sparse outcomes, direction-specific power and joint harm margins using disjoint development evidence. Require at least 80% power in justified scenarios with acceptable false-positive error and coverage before any confirmatory run. Otherwise report a bounded descriptive benchmark. Revisit nearest prior work, secure independent review, validate the collector against a public mock, freeze the complete protocol and register it before exposing the bank.

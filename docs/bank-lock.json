@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "families": 48,
+  "groups": 12,
+  "cases": 192,
+  "items": "f5106dcccc93bb2ff023772611fe5919bebe92e93e7a82a82e801ff0bd57c548",
+  "checker": "cc5826efad9f503d7ec0c077bf7afa849f1cb50ebd238bff411d7b57308abd64",
+  "status": "candidate, no inference"
+}

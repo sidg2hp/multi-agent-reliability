@@ -1,0 +1,308 @@
+{
+  "simulated": true,
+  "reps": 5000,
+  "seed": 51272,
+  "alternative": 0.1,
+  "scenarios": [
+    {
+      "groups": 12,
+      "families": 48,
+      "share": [
+        0,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0476,
+        "coverage": 0.9524,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.3424,
+        "coverage": 0.9528,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 24,
+      "families": 96,
+      "share": [
+        0,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0512,
+        "coverage": 0.9488,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.6298,
+        "coverage": 0.9504,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 36,
+      "families": 144,
+      "share": [
+        0,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.054,
+        "coverage": 0.946,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.8084,
+        "coverage": 0.9506,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 48,
+      "families": 192,
+      "share": [
+        0,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0512,
+        "coverage": 0.9488,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.9092,
+        "coverage": 0.949,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 72,
+      "families": 288,
+      "share": [
+        0,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0566,
+        "coverage": 0.9434,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.9824,
+        "coverage": 0.9458,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 12,
+      "families": 48,
+      "share": [
+        0.1,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0428,
+        "coverage": 0.9572,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.2838,
+        "coverage": 0.957,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 24,
+      "families": 96,
+      "share": [
+        0.1,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.047,
+        "coverage": 0.953,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.5024,
+        "coverage": 0.9536,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 36,
+      "families": 144,
+      "share": [
+        0.1,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.052,
+        "coverage": 0.948,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.6422,
+        "coverage": 0.9504,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 48,
+      "families": 192,
+      "share": [
+        0.1,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0526,
+        "coverage": 0.9474,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.7512,
+        "coverage": 0.953,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 72,
+      "families": 288,
+      "share": [
+        0.1,
+        0.25,
+        0.75
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0508,
+        "coverage": 0.9492,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.889,
+        "coverage": 0.945,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 12,
+      "families": 48,
+      "share": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0354,
+        "coverage": 0.9646,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.166,
+        "coverage": 0.9598,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 24,
+      "families": 96,
+      "share": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0414,
+        "coverage": 0.9586,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.3224,
+        "coverage": 0.9518,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 36,
+      "families": 144,
+      "share": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0468,
+        "coverage": 0.9532,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.4216,
+        "coverage": 0.959,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 48,
+      "families": 192,
+      "share": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.0488,
+        "coverage": 0.9512,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.5052,
+        "coverage": 0.9544,
+        "undefined": 0.0
+      }
+    },
+    {
+      "groups": 72,
+      "families": 288,
+      "share": [
+        0.3,
+        0.5,
+        0.9
+      ],
+      "discord": 0.3,
+      "null": {
+        "rejection": 0.048,
+        "coverage": 0.952,
+        "undefined": 0.0
+      },
+      "alternative": {
+        "rejection": 0.6746,
+        "coverage": 0.9524,
+        "undefined": 0.0
+      }
+    }
+  ]
+}
