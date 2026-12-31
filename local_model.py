@@ -8,21 +8,36 @@ import time
 import urllib.request
 from contextlib import contextmanager
 from pathlib import Path
+from typing import Protocol
+
+from resources import monitor
 
 ROOT = Path(__file__).resolve().parent
-MODEL = ROOT / ".local/model.gguf"
+MODELS = json.loads((ROOT / "models.json").read_text())
 SERVER = ROOT / ".local/runtime/llama-server.exe"
-SHA = "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db"
+
+
+class Adapter(Protocol):
+    def __call__(self, message: str, seed: int, mode: str = "binary") -> dict: ...
 
 
 @contextmanager
-def local_model(path):
+def local_model(path, model="q05", hours=4):
     if path.exists():
         raise FileExistsError(path)
-    with MODEL.open("rb") as file:
-        if hashlib.file_digest(file, "sha256").hexdigest() != SHA:
-            raise ValueError("Unexpected model")
     path.parent.mkdir(parents=True, exist_ok=True)
+    with monitor(path, hours) as guard:
+        with serve(path, model, guard) as pair:
+            yield pair
+
+
+@contextmanager
+def serve(path, model, guard):
+    filename, sha, source = MODELS[model]
+    weights = ROOT / ".local" / filename
+    with weights.open("rb") as file:
+        if hashlib.file_digest(file, "sha256").hexdigest() != sha:
+            raise ValueError("Unexpected model")
     with socket.socket() as sock:
         sock.bind(("127.0.0.1", 0))
         port = sock.getsockname()[1]
@@ -35,12 +50,17 @@ def local_model(path):
         with opener.open(req, timeout=90) as response:
             return json.load(response)
 
-    def ask(message, seed):
+    def ask(message, seed, mode="binary"):
+        guard.check()
+        if mode not in ("binary", "free"):
+            raise ValueError(mode)
         start = time.monotonic()
         result = request("v1/chat/completions", {
             "messages": [{"role": "user", "content": message}],
-            "seed": seed, "temperature": 0, "max_tokens": 3,
-            "cache_prompt": False, "grammar": 'root ::= [AB]'})
+            "seed": seed, "temperature": 0, "max_tokens": 3 if mode == "binary" else 24,
+            "chat_template_kwargs": {"enable_thinking": False},
+            "cache_prompt": False, **({"grammar": 'root ::= [AB]'} if mode == "binary" else {})})
+        guard.check()
         usage = result["usage"]
         return {"choice": result["choices"][0]["message"]["content"].strip(),
                 "tokens": usage["total_tokens"], "usage": usage,
@@ -48,12 +68,15 @@ def local_model(path):
 
     with path.with_suffix(".log").open("wb") as log:
         start = time.monotonic()
-        proc = subprocess.Popen([str(SERVER), "-m", str(MODEL), "-c", "1024",
+        guard.check()
+        proc = subprocess.Popen([str(SERVER), "-m", str(weights), "-c", "1024",
             "--device", "Vulkan0", "-ngl", "99", "-np", "1", "--no-ui", "-lv", "4",
             "--host", "127.0.0.1", "--port", str(port), "--api-key", key],
             stdout=log, stderr=subprocess.STDOUT, creationflags=subprocess.CREATE_NO_WINDOW)
+        guard.proc = proc
         try:
             while True:
+                guard.check()
                 if proc.poll() is not None or time.monotonic() - start > 60:
                     raise RuntimeError("Server startup failed, see local log")
                 try:
@@ -62,7 +85,8 @@ def local_model(path):
                 except OSError:
                     pass
                 time.sleep(.25)
-            yield ask, {"model_sha256": SHA, "runtime": "llama.cpp b13852",
+            yield ask, {"model_sha256": sha, "model": model, "source": source,
+                        "runtime": "llama.cpp b13852",
                         "device": "Vulkan0", "cold_s": round(time.monotonic()-start, 4)}
         finally:
             if proc.poll() is None:
