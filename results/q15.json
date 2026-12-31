@@ -1,0 +1,976 @@
+{
+  "backend": {
+    "cold_s": 8.843,
+    "device": "Vulkan0",
+    "model": "q15",
+    "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "runtime": "llama.cpp b13852",
+    "source": "Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/91cad51170dc346986eccefdc2dd33a9da36ead9/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+  },
+  "cases": "88be20da810f4385fc024f9e775df1156269835451f1f5124101da138661a88d",
+  "device_peak_c": 61,
+  "device_peak_mib": 2133,
+  "rows": [
+    {
+      "choice": "NO",
+      "id": "math-2",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 4.485,
+      "tokens": 53
+    },
+    {
+      "choice": "NO",
+      "id": "software-2",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.109,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "software-5",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "math-1",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.078,
+      "tokens": 52
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-7",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.078,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "math-3",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 58
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-4",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.078,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "software-2",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.079,
+      "tokens": 62
+    },
+    {
+      "choice": "NO",
+      "id": "math-4",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.078,
+      "tokens": 51
+    },
+    {
+      "choice": "B",
+      "id": "software-3",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.062,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-7",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "math-3",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-0",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "NO",
+      "id": "math-3",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.031,
+      "tokens": 53
+    },
+    {
+      "choice": "B",
+      "id": "software-5",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.046,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "math-6",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-6",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.094,
+      "tokens": 72
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-7",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.094,
+      "tokens": 79
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-4",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.062,
+      "tokens": 72
+    },
+    {
+      "choice": "B",
+      "id": "math-4",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.094,
+      "tokens": 56
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-3",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-4",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 77
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-5",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.063,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-7",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.078,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-2",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "math-4",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.063,
+      "tokens": 56
+    },
+    {
+      "choice": "B",
+      "id": "software-4",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "math-2",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-0",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.078,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-2",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "math-4",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 56
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-7",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.078,
+      "tokens": 74
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-6",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 77
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-5",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 79
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-3",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.078,
+      "tokens": 79
+    },
+    {
+      "choice": "NO",
+      "id": "software-7",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "B",
+      "id": "software-0",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.078,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "math-1",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "B",
+      "id": "math-5",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-0",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "math-3",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.046,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-2",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-1",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "math-7",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "math-5",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "math-3",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-7",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "software-5",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.078,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "math-0",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "B",
+      "id": "software-3",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "software-6",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "NO",
+      "id": "software-0",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.093,
+      "tokens": 55
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-4",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.078,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "software-6",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "math-4",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 56
+    },
+    {
+      "choice": "NO",
+      "id": "software-3",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.062,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "software-6",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.047,
+      "tokens": 55
+    },
+    {
+      "choice": "B",
+      "id": "software-1",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "math-0",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.078,
+      "tokens": 57
+    },
+    {
+      "choice": "B",
+      "id": "software-7",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-5",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.094,
+      "tokens": 79
+    },
+    {
+      "choice": "A",
+      "id": "math-5",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-1",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 60
+    },
+    {
+      "choice": "A",
+      "id": "math-2",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-6",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "software-6",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "math-1",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 57
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-0",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.063,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "software-1",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "math-6",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-2",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.063,
+      "tokens": 74
+    },
+    {
+      "choice": "B",
+      "id": "math-0",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 57
+    },
+    {
+      "choice": "B",
+      "id": "math-1",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 57
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-1",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "software-0",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "software-5",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "software-6",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "B",
+      "id": "software-4",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-1",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.063,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-4",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 77
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-3",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.078,
+      "tokens": 79
+    },
+    {
+      "choice": "YES",
+      "id": "math-0",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.062,
+      "tokens": 52
+    },
+    {
+      "choice": "B",
+      "id": "software-1",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.079,
+      "tokens": 60
+    },
+    {
+      "choice": "A",
+      "id": "math-7",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-3",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-0",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.078,
+      "tokens": 72
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-5",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.062,
+      "tokens": 79
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-1",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "math-0",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "software-4",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.031,
+      "tokens": 55
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-5",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.063,
+      "tokens": 74
+    },
+    {
+      "choice": "B",
+      "id": "math-7",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.062,
+      "tokens": 58
+    },
+    {
+      "choice": "A",
+      "id": "math-5",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.032,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-2",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 79
+    },
+    {
+      "choice": "B",
+      "id": "software-7",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "software-2",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-6",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 77
+    },
+    {
+      "choice": "B",
+      "id": "math-6",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-1",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.062,
+      "tokens": 72
+    },
+    {
+      "choice": "B",
+      "id": "software-3",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "enterprise-0",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.062,
+      "tokens": 77
+    },
+    {
+      "choice": "NO",
+      "id": "math-5",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.047,
+      "tokens": 53
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-2",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.063,
+      "tokens": 79
+    },
+    {
+      "choice": "NO",
+      "id": "math-6",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.047,
+      "tokens": 52
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-0",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 77
+    },
+    {
+      "choice": "A",
+      "id": "math-7",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "math-6",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 57
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-6",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.046,
+      "tokens": 77
+    },
+    {
+      "choice": "NO",
+      "id": "math-7",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.031,
+      "tokens": 53
+    },
+    {
+      "choice": "B",
+      "id": "math-2",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.031,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-4",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "A",
+      "id": "math-2",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 58
+    },
+    {
+      "choice": "B",
+      "id": "software-5",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.046,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "software-4",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.047,
+      "tokens": 60
+    },
+    {
+      "choice": "NO",
+      "id": "enterprise-3",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.063,
+      "tokens": 74
+    },
+    {
+      "choice": "B",
+      "id": "software-7",
+      "mode": "binary",
+      "order": true,
+      "seconds": 0.047,
+      "tokens": 62
+    },
+    {
+      "choice": "B",
+      "id": "math-1",
+      "mode": "binary",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 57
+    },
+    {
+      "choice": "NO",
+      "id": "software-1",
+      "mode": "semantic",
+      "order": null,
+      "seconds": 0.047,
+      "tokens": 55
+    },
+    {
+      "choice": "B",
+      "id": "software-2",
+      "mode": "free",
+      "order": true,
+      "seconds": 0.063,
+      "tokens": 62
+    },
+    {
+      "choice": "A",
+      "id": "enterprise-3",
+      "mode": "free",
+      "order": false,
+      "seconds": 0.062,
+      "tokens": 79
+    }
+  ],
+  "seed": 41
+}
