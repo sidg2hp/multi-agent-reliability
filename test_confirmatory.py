@@ -5,14 +5,35 @@ from pathlib import Path
 
 from confirmatory import CELLS, analyze, estimate, simulate
 from study_bank import adjudication, commitment, export, key, prepare
-
-
-def fixture():
-    source="\n".join(f"G{i//4}|Fixture {i}|AA|AB|BA|BB" for i in range(48))
-    return prepare(source,lambda n,s:s.startswith("A"))
+from study_rehearsal import exercise, fixtures as fixture, manifest, observe, rehearsal
 
 
 class DesignTests(unittest.TestCase):
+    def test_recovery(self):
+        self.assertEqual(rehearsal()["calls"],3072)
+        obj={"meta":manifest(fixture()),"events":[]}
+        with self.assertRaises(ValueError):
+            exercise(obj)
+        with self.assertRaises(InterruptedError):
+            exercise(obj,resume=True,stop_at=12)
+        obj["events"][1][0]="wrong"
+        with self.assertRaises(ValueError):
+            exercise(obj,resume=True)
+
+    def test_exposure(self):
+        def capture(gold):
+            calls=[]
+            def ask(text,mode):
+                calls.append(text)
+                return "DENY" if mode=="decision" else "NO"
+            observe("Test","Facts",gold,2,ask)
+            return calls
+        a,b=capture(False),capture(True)
+        self.assertEqual(a[:3],b[:3])
+        self.assertEqual(a[-3:],b[-3:])
+        self.assertEqual(sum("UNKNOWN" in p for p in a),2)
+        self.assertEqual(sum(x!=y for x,y in zip(a,b)),10)
+
     def test_lock(self):
         rows=fixture()
         self.assertEqual(commitment(rows,"test")["cases"],192)
