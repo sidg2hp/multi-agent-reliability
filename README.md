@@ -2,7 +2,17 @@
 
 Does seeing another agent's recommendation before making an independent judgment change the risk of a wrong action? This repository provides a local evaluation harness, a model admission screen and a research protocol for testing that question.
 
-**Current result.** On 16 new paired policy families the effect of delaying wrong advice changed from the earlier screen. Qwen3 4B approved 31/32 prohibited action presentations under both timings. Phi-3 Mini made four fewer erroneous approvals under wrong advice and four more under correct advice. Each case was presented in two orders. These exploratory findings give no general safety guarantee.
+**Current result.** Adding one sentence to the decision prompt reversed the observed benefit of delaying incorrect advice for Phi-3 Mini. Delay went from four fewer erroneous approvals to three more across 16 prohibited cases shown in two orders. Qwen3 4B showed no net reduction under either prompt. These are exploratory results on synthetic cases.
+
+## Workshop research
+
+[Evidence and validation checklist](docs/WORKSHOP.md) · [Paired verification](docs/VERIFICATION.md) · [Explicit decision mapping](docs/WORDING.md) · [Software and math checks](docs/RECONSTRUCTION.md) · [Confirmatory feasibility](docs/CONFIRMATION.md)
+
+![How the placement of peer errors affects approval risk](docs/advice-bounds.svg)
+
+At the same peer accuracy, delaying advice can help on one set of cases and hurt on another. The shaded regions give the feasible range on the original 16 prohibited cases. Each line averages over uniformly placed errors. Dots use the other model's direct recommendations. Run `python advice_bounds.py` to regenerate the CSV and chart. Run `python wording_report.py` to check both prompt variants by exhaustive enumeration. The chart reuses measured outcomes and has no sampling error bars.
+
+The 192-case candidate bank remains offline and unexposed. Run `python study_rehearsal.py` for a public mock run and `python confirmatory.py` for the paired power simulation. The mock has no inferential value and the current study design is underpowered.
 
 ## Explore the results locally
 

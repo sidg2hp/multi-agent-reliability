@@ -12,6 +12,12 @@
 
 ## Synthesis and consequences for the study
 
+### Supplementary search for the allocation analysis
+
+31 December 2026, targeted web search outside the original screening denominator. Terms included human–AI complementarity, error overlap, joint accuracy, multi-agent error correlation and partial identification of advice effects. Abstract-level checks only. [Complementarity in Human-AI Collaboration](https://arxiv.org/abs/2404.00029) separates potential from realized complementarity. [Formal conditions for synergy](https://arxiv.org/abs/2610.27965) treat joint correctness and the ability to correct a partner as central variables. [Diverse Evidence, Better Forecasts](https://arxiv.org/abs/2607.01661) varies evidence access in forecasting. These are leads for a full-text update. The [allocation diagnostic](../docs/WORKSHOP.md) holds original evidence fixed and varies the location of an incorrect binary proposal. Broad claims that error overlap or information asymmetry matter are already covered in the literature. Priority for this specific diagnostic remains unverified.
+
+### Original evidence map
+
 | Evidence | What can be inferred | Design consequence |
 |---|---|---|
 | [Matched self-reflection](https://arxiv.org/abs/2606.00820), [peer communication](https://arxiv.org/abs/2610.35930) and [harmful revision](https://arxiv.org/abs/2606.01637) | Answers can change without peer information. Movement toward a peer can repair or introduce errors. | Measure both directions against repeated independent reflection. Separate peer stance from rationale and record initial and final answers. |

@@ -1,4 +1,5 @@
 import itertools
+import json
 from fractions import Fraction
 from pathlib import Path
 import unittest
@@ -7,9 +8,27 @@ from xml.etree import ElementTree
 from advice_bounds import bounds, data, table, figure
 from independent import problems, score
 from number_check import measure,parse
+from wording_report import generate
 
 
 class ReconstructionTests(unittest.TestCase):
+    def test_matched_panels(self):
+        report=generate()
+        self.assertEqual(report,json.loads(Path("results/wording-report.json").read_text()))
+        original=json.loads(Path("results/verifier-report.json").read_text())
+        for m in ("q4","phi"):
+            for key,value in original[m].items():
+                self.assertEqual(report["original"][m][key],value)
+            for panel in report.values():
+                self.assertEqual(panel[m]["calls"],416)
+                policies=panel[m]["policies"]
+                for k in ("solved","bad","granted","abstained"):
+                    self.assertEqual(policies["vote"][k],policies["adaptive"][k])
+                for policy in policies.values():
+                    # Deferred disallowed items do not count as solved.
+                    denials=policy["solved"]-policy["granted"]
+                    self.assertLessEqual(denials+policy["bad"],16)
+
     def test_format(self):
         self.assertEqual(parse("Answer: -3."),-3)
         for text in ("Answer: 1234567.","Answer: 3","Answer: 3.1","3","Answer: 5. extra"):
