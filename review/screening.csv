@@ -1,0 +1,158 @@
+index,version,query,title,decision,reason_or_theme,url,pdf_sha256
+0,2602.19843v1,0 5,MAS-FIRE: Fault Injection and Reliability Evaluation for LLM-Based Multi-Agent Systems,include,propagation,https://arxiv.org/abs/2602.19843v1,6d8cbaf046658434501316888859e7c748ddf2c6c7bc6c102c5018f27ba3ad14
+1,2606.29026v1,0,Preventing Error Propagation in Multi-Agent AI through Runtime Monitoring,include,propagation,https://arxiv.org/abs/2606.29026v1,fd30693b594ba881a3fe2198fb91e6fb2f79d4f2f1b17ac979c7647c51484395
+2,2608.24271v1,0,Observability and Fault Injection for LLM-Based Multi-Agent Systems in Software Engineering,include,propagation,https://arxiv.org/abs/2608.24271v1,d5080fc7a26cbee0d71f629aec2dda65eb47934f111af80f268dd6f4b467b4d1
+3,2606.07937v1,0,Hallucination Cascade: Analyzing Error Propagation in Multi-Agent LLM Systems,include,propagation,https://arxiv.org/abs/2606.07937v1,6fdace4f794b8542cb221a0e8781f02e9649444f5b6988d5a2d629b61f62c454
+4,2506.01332v1,0,An Empirical Study of Group Conformity in Multi-Agent Systems,include,influence,https://arxiv.org/abs/2506.01332v1,eca0379793875bde5810e593e95dd7241a7f967490bfbef4c0626cb8cc194003
+5,2610.11600v1,0,Error-Propagation Modeling for Failure Attribution in LLM-Based Multi-Agent Systems,include,propagation,https://arxiv.org/abs/2610.11600v1,4ce3360caf13e7192f87792df966323ca56cb099c0019ca5ed323cf6cb6c9cad
+6,2606.19494v1,0 2,Hidden Anchors in Multi-Agent LLM Deliberation,include,influence,https://arxiv.org/abs/2606.19494v1,3cb18b033b1c79c04a8fc40693853b68795900da8af98847eb63927de207874a
+7,2612.09618v2,0 2,Worlds at Anchor: Consistent Multi-Agent World Generation with 3D Anchors,exclude,outside LLM review mechanism,https://arxiv.org/abs/2612.09618v2,
+8,2405.03862v3,0,"Persona Inconstancy in Multi-Agent LLM Collaboration: Conformity, Confabulation, and Impersonation",exclude,different task or modality,https://arxiv.org/abs/2405.03862v3,
+9,2609.33495v1,0,LLMs Trust Their Own: Identity-Dependent Conformity in Multi-Agent Systems,include,influence,https://arxiv.org/abs/2609.33495v1,8c13ebb78df164951eb044b9528f97a83eceebe82e58da4531b011102ff5030a
+10,2608.14588v1,0,The Hallucination Snowball: Modeling Error Propagation as State Transitions in Multi-Agent LLM Pipelines,include,propagation,https://arxiv.org/abs/2608.14588v1,abc264e94cb4968e085caf097cea29267159b95a8762e3c7b8491165184c4aa6
+11,2606.00820v2,0,Not All Flips Are Conformity: Decomposing Stance Convergence in Multi-Agent LLM Debate,include,influence,https://arxiv.org/abs/2606.00820v2,c0ea88328d321d1f7c990148791acfcd46e57de806159571c1bb4814641dab52
+12,2611.31063v1,0,From Local Errors to System Failures: Modeling and Benchmarking Error Propagation in Multi-Agent LLM Systems,include,propagation,https://arxiv.org/abs/2611.31063v1,f765c7536130bc00b59d3f755e3ac5114d38260d832e7d41012285db758aac80
+13,2507.13038v1,0 1,MAD-Spear: A Conformity-Driven Prompt Injection Attack on Multi-Agent Debate Systems,exclude,outside LLM review mechanism,https://arxiv.org/abs/2507.13038v1,
+14,2304.00432v2,0,Multi-Agent Reachability Calibration with Conformal Prediction,exclude,outside LLM review mechanism,https://arxiv.org/abs/2304.00432v2,
+15,2601.05606v2,0,Conformity Dynamics in LLM Multi-Agent Systems: The Roles of Topology and Self-Social Weighting,include,influence,https://arxiv.org/abs/2601.05606v2,479cdedabfc8be4729f2f03397a85ad237ba75adbfa3c901f041f794a637be46
+16,2608.03648v2,0 1,Group Perspective Matters: Regulating Debate Relationships Can Mitigate Blind Conformity in Multi-Agent Debate,include,influence,https://arxiv.org/abs/2608.03648v2,603f931aa949f52a475f32605319f106a62ac665b62925b9d02b708c26f7fa81
+17,2612.26870v1,0,ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning,include,comparators,https://arxiv.org/abs/2612.26870v1,c0299c9f219e5edb35ae3230b2ab08bd19f17819eee27ba69cc98ae18c3ed23a
+18,2606.00717v1,0,Multi-Agent Conformal Prediction with Personalized Statistical Validity,exclude,outside LLM review mechanism,https://arxiv.org/abs/2606.00717v1,
+19,2611.29037v1,0,Distributed Interactive Conformal Prediction for Multi-Agent Systems,exclude,outside LLM review mechanism,https://arxiv.org/abs/2611.29037v1,
+20,2609.03425v1,0,The Civilization Framework: Sovereign-Anchored Communication Between Personal Multi-Agent Systems,exclude,outside LLM review mechanism,https://arxiv.org/abs/2609.03425v1,
+21,2403.16871v2,0,Conformal Off-Policy Prediction for Multi-Agent Systems,exclude,outside LLM review mechanism,https://arxiv.org/abs/2403.16871v2,
+22,2605.13725v1,0 2,ScioMind: Cognitively Grounded Multi-Agent Social Simulation with Anchoring-Based Belief Dynamics and Dynamic Profiles,exclude,different task or modality,https://arxiv.org/abs/2605.13725v1,
+23,2512.02485v1,0 2,UCAgents: Unidirectional Convergence for Visual Evidence Anchored Multi-Agent Medical Decision-Making,exclude,different task or modality,https://arxiv.org/abs/2512.02485v1,
+24,2604.19005v3,0 2,Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection,exclude,different task or modality,https://arxiv.org/abs/2604.19005v3,
+25,2405.02034v1,0,Multi-Agent Coverage Control on Surfaces Using Conformal Mapping,exclude,outside LLM review mechanism,https://arxiv.org/abs/2405.02034v1,
+26,2609.31531v1,0 2,HySTAR: Anchored Hypergraphs for Stable Credit Assignment in Cooperative Multi-Agent Reinforcement Learning,exclude,outside LLM review mechanism,https://arxiv.org/abs/2609.31531v1,
+27,2609.06367v1,0,Robust Conformal Consensus: Multi-Agent LLM-as-a-Judge Interval Evaluation with Conformal Prediction,exclude,method outside comparison scope,https://arxiv.org/abs/2609.06367v1,
+28,2306.11128v2,0,CAMMARL: Conformal Action Modeling in Multi Agent Reinforcement Learning,exclude,outside LLM review mechanism,https://arxiv.org/abs/2306.11128v2,
+29,2612.10404v1,0 2,RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems,include,verification,https://arxiv.org/abs/2612.10404v1,04524f5df42e28ef57d8f1c31b594b420f55eb8b1017a7d332ebcb48eca22c84
+30,2612.11458v1,0 2,ACUC-FM: Anchored Contextual UtilityCalibrated Flow Matching for Multi-Agent Interactive Trajectory Prediction,exclude,outside LLM review mechanism,https://arxiv.org/abs/2612.11458v1,
+31,2608.20564v1,0,Consilience: Conformally Calibrated Communication Control for Hidden-Profile Multi-Agent Reasoning,exclude,method outside comparison scope,https://arxiv.org/abs/2608.20564v1,
+32,2604.07667v2,0,From Debate to Decision: Conformal Social Choice for Safe Multi-Agent Deliberation,exclude,method outside comparison scope,https://arxiv.org/abs/2604.07667v2,
+33,2511.11567v1,0,Who Moved My Distribution? Conformal Prediction for Interactive Multi-Agent Systems,exclude,outside LLM review mechanism,https://arxiv.org/abs/2511.11567v1,
+34,2608.00679v1,0,HetGPS: Scalable Graph Multi-Agent Reinforcement Learning with Physics-Anchored Adaptive Safety for EV Charging,exclude,outside LLM review mechanism,https://arxiv.org/abs/2608.00679v1,
+35,2502.04697v1,0,Multi-Agent Coverage Control in Non-Convex Annulus Region with Conformal Mapping,exclude,outside LLM review mechanism,https://arxiv.org/abs/2502.04697v1,
+36,2508.04915v1,0,ConfAgents: A Conformal-Guided Multi-Agent Framework for Cost-Efficient Medical Diagnosis,exclude,method outside comparison scope,https://arxiv.org/abs/2508.04915v1,
+37,2610.28285v1,0,Conformal Koopman Certificates for Nonlinear Multi-Agent Consensus on Time-Evolving Graphs,exclude,outside LLM review mechanism,https://arxiv.org/abs/2610.28285v1,
+38,2602.06038v1,0,CommCP: Efficient Multi-Agent Coordination via LLM-Based Communication with Conformal Prediction,exclude,method outside comparison scope,https://arxiv.org/abs/2602.06038v1,
+39,2609.11709v1,0,When Agents Disagree: Bayesian Backward Reasoning as a Label-Free Anchor for Multi-Agent Collective Decision-Making,include,verification,https://arxiv.org/abs/2609.11709v1,9233f9d393724d8285b83c5687a4facefc4161e128299aafdb8f0daf685bfffc
+40,2507.19550v1,0 2,Towards Multi-Agent Economies: Enhancing the A2A Protocol with Ledger-Anchored Identities and x402 Micropayments for AI Agents,exclude,outside LLM review mechanism,https://arxiv.org/abs/2507.19550v1,
+41,2504.04615v2,0,Conformal Data-driven Control of Stochastic Multi-Agent Systems under Collaborative Signal Temporal Logic Specifications,exclude,outside LLM review mechanism,https://arxiv.org/abs/2504.04615v2,
+42,2409.18862v4,0,"Safe Decentralized Multi-Agent Control using Black-Box Predictors, Conformal Decision Policies, and Control Barrier Functions",exclude,outside LLM review mechanism,https://arxiv.org/abs/2409.18862v4,
+43,2506.13755v1,0,MARCO: Hardware-Aware Neural Architecture Search for Edge Devices with Multi-Agent Reinforcement Learning and Conformal Prediction Filtering,exclude,outside LLM review mechanism,https://arxiv.org/abs/2506.13755v1,
+44,2509.11035v1,1,Free-MAD: Consensus-Free Multi-Agent Debate,exclude,method outside comparison scope,https://arxiv.org/abs/2509.11035v1,
+45,2611.39096v1,1,Stance Entropy and Judge Evaluation in Multi-Agent Debates,exclude,method outside comparison scope,https://arxiv.org/abs/2611.39096v1,
+46,2510.12697v1,1,Multi-Agent Debate for LLM Judges with Adaptive Stability Detection,exclude,method outside comparison scope,https://arxiv.org/abs/2510.12697v1,
+47,2612.20577v1,1,Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?,include,comparators,https://arxiv.org/abs/2612.20577v1,68e99c5a8c3dcfdd24c6b48d75e6bbc7e129733cfaf0856a2f3be1cc6338ac1b
+48,2601.05746v2,1,DynaDebate: Breaking Homogeneity in Multi-Agent Debate with Dynamic Path Generation,exclude,method outside comparison scope,https://arxiv.org/abs/2601.05746v2,
+49,2509.15172v3,1,Self-Improvement of Language Models by Post-Training on Multi-Agent Debate,exclude,method outside comparison scope,https://arxiv.org/abs/2509.15172v3,
+50,2601.19921v3,1,Demystifying Multi-Agent Debate: The Role of Confidence and Diversity,include,comparators,https://arxiv.org/abs/2601.19921v3,4f10005ba403bf5c88464b0cde4411a2bfe8cb3bda73b576d347946c01f708ad
+51,2502.19130v4,1,Voting or Consensus? Decision-Making in Multi-Agent Debate,include,comparators,https://arxiv.org/abs/2502.19130v4,5619d95a348b4cb060e684f2f32b6ea326e832a519d7bf130488fe3230c6c08e
+52,2605.12718v2,1,Multi-Agent Debate for Belief Optimization in Defeasible Domains,exclude,method outside comparison scope,https://arxiv.org/abs/2605.12718v2,
+53,2603.06801v1,1,Breaking the Martingale Curse: Multi-Agent Debate via Asymmetric Cognitive Potential Energy,exclude,method outside comparison scope,https://arxiv.org/abs/2603.06801v1,
+54,2611.09568v1,1,Alignment by Confident Debate: Preference Learning from Multi-Agent Debate,exclude,method outside comparison scope,https://arxiv.org/abs/2611.09568v1,
+55,2609.35875v1,1,Beyond Symmetric Agents: Cognitive Diversity and Multi-Agent Debate in Small Language Models,include,comparators,https://arxiv.org/abs/2609.35875v1,5fc206ae43477775feb62eec79ecd74346ae5c245ccb9e63769e1f1bb5aa2027
+56,2511.07784v1,1,Can LLM Agents Really Debate? A Controlled Study of Multi-Agent Debate in Logical Reasoning,include,comparators,https://arxiv.org/abs/2511.07784v1,9a272b7c25e0cedfddbfa790babc4180fac20cece8c1ad9698c29aa2c93d0385
+57,2512.09935v1,1,Exploring Health Misinformation Detection with Multi-Agent Debate,exclude,different task or modality,https://arxiv.org/abs/2512.09935v1,
+58,2605.14495v1,1,Contestable Multi-Agent Debate with Arena-based Argumentative Computation for Multimedia Verification,exclude,different task or modality,https://arxiv.org/abs/2605.14495v1,
+59,2603.20640v2,1,Hear Both Sides: Efficient Multi-Agent Debate via Diversity-Aware Message Retention,exclude,method outside comparison scope,https://arxiv.org/abs/2603.20640v2,
+60,2509.05396v2,1,Talk Isn't Always Cheap: Understanding Failure Modes in Multi-Agent Debate,include,comparators,https://arxiv.org/abs/2509.05396v2,d5c326b73f3229e75d8cd7ebe48ec3fb4ac3e140b8d0e323f103e29f335153d1
+61,2510.10002v4,1,Interaction Protocol Shapes Moral Judgment in Multi-Agent Debate,exclude,method outside comparison scope,https://arxiv.org/abs/2510.10002v4,
+62,2406.03075v1,1,Towards Detecting LLMs Hallucination via Markov Chain-based Multi-agent Debate Framework,exclude,method outside comparison scope,https://arxiv.org/abs/2406.03075v1,
+63,2605.00914v1,1,The Cost of Consensus: Isolated Self-Correction Prevails Over Unguided Homogeneous Multi-Agent Debate,include,comparators,https://arxiv.org/abs/2605.00914v1,6f3c6015947ad3def0bbf15c08b0138a6f824cd4ae9be448bab8af71a5b225fd
+64,2604.09679v2,1,HCP-MAD:Heterogeneous Consensus-Progressive Reasoning for Efficient Multi-Agent Debate,exclude,method outside comparison scope,https://arxiv.org/abs/2604.09679v2,
+65,2612.03780v1,1,DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control,include,comparators,https://arxiv.org/abs/2612.03780v1,8392a5a28461e4d3320f35d95b6b6c4cf4b1e6f00e25922c86a1fe1f9489d05b
+66,2612.41017v1,1,GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate,exclude,method outside comparison scope,https://arxiv.org/abs/2612.41017v1,
+67,2603.28488v3,1,Courtroom-Style Multi-Agent Debate with Progressive RAG and Role-Switching for Controversial Claim Verification,exclude,different task or modality,https://arxiv.org/abs/2603.28488v3,
+68,2606.02866v1,1,When Helping Hurts and How to Fix It: Multi-Agent Debate for Data Cleaning,include,comparators,https://arxiv.org/abs/2606.02866v1,ed31ddbc7754799e3a67d1f9f69fc1c46276d93513ac0a40c3f20b7c2f41712a
+69,2610.05615v3,1,DREAM: Dynamic Resolution Assignment For Multimodal Multi-agent Debate,exclude,different task or modality,https://arxiv.org/abs/2610.05615v3,
+70,2609.31422v1,1,Towards Mitigating Fabricated Consensus: The Active Provenance Gate for Multi-Agent Debate Synthesis,include,propagation,https://arxiv.org/abs/2609.31422v1,f7b61ace96372da92f457310183e2f5b8f3b0d01442f0721b41b22e11a40bd65
+71,2604.10389v2,1,BLUEmed: Retrieval-Augmented Multi-Agent Debate for Clinical Error Detection,exclude,different task or modality,https://arxiv.org/abs/2604.10389v2,
+72,2510.22967v2,1,MAD-Fact: A Multi-Agent Debate Framework for Long-Form Factuality Evaluation in LLMs,exclude,different task or modality,https://arxiv.org/abs/2510.22967v2,
+73,2601.04742v1,1,Tool-MAD: A Multi-Agent Debate Framework for Fact Verification with Diverse Tool Augmentation and Adaptive Retrieval,exclude,different task or modality,https://arxiv.org/abs/2601.04742v1,
+74,2602.14251v1,1,Multi-Agent Debate: A Unified Agentic Framework for Tabular Anomaly Detection,exclude,different task or modality,https://arxiv.org/abs/2602.14251v1,
+75,2604.13551v1,1,Debate to Align: Reliable Entity Alignment through Two-Stage Multi-Agent Debate,exclude,different task or modality,https://arxiv.org/abs/2604.13551v1,
+76,2410.12853v2,1,Diversity of Thought Elicits Stronger Reasoning Capabilities in Multi-Agent Debate Frameworks,exclude,method outside comparison scope,https://arxiv.org/abs/2410.12853v2,
+77,2402.07401v1,1,Can LLMs Produce Faithful Explanations For Fact-checking? Towards Faithful Explainable Fact-Checking via Multi-Agent Debate,exclude,different task or modality,https://arxiv.org/abs/2402.07401v1,
+78,2604.02668v2,2,Too Polite to Disagree: Understanding Sycophancy Propagation in Multi-Agent Systems,include,influence,https://arxiv.org/abs/2604.02668v2,09d38489e1d0d7c7956425c62d8650ce5679c673f94c4ed73e80666eff22d7d8
+79,2601.15436v3,2,Not Your Typical Sycophant: The Elusive Nature of Sycophancy in Large Language Models,exclude,method outside comparison scope,https://arxiv.org/abs/2601.15436v3,
+80,2605.12991v3,2,Not Just RLHF: Why Alignment Alone Won't Fix Multi-Agent Sycophancy,include,influence,https://arxiv.org/abs/2605.12991v3,bcb931fdd53b2a4c19e081db8d6612fcef9665cbbf8d272a58889a88f68460de
+81,2606.26155v1,2,Detecting and Controlling Sycophancy with Cascading Linear Features,exclude,method outside comparison scope,https://arxiv.org/abs/2606.26155v1,
+82,2510.04721v2,2,BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs,exclude,different task or modality,https://arxiv.org/abs/2510.04721v2,
+83,2509.23055v1,2,Peacemaker or Troublemaker: How Sycophancy Shapes Multi-Agent Debate,include,influence,https://arxiv.org/abs/2509.23055v1,a9a7fd7c3004ca552870ef04d4146a0acaf54627056ead298e025651c12fe57a
+84,2612.35340v1,2,SightFirst: When Reasoning Amplifies Visual Sycophancy,include,influence,https://arxiv.org/abs/2612.35340v1,896b67b4ba39fdf7c2f74222a25ae7d3890da24ac2df4baa61d4384e4f9963ec
+85,2511.05766v2,2,Anchors in the Machine: Behavioral and Attributional Evidence of Anchoring Bias in LLMs,include,influence,https://arxiv.org/abs/2511.05766v2,7ef5b3da61d78a4b2fa38537ab265b127cafe143fc973c39eae3a76769bb21cf
+86,2608.07920v1,2 5,Forged Peer Judgments Mislead Multimodal LLM Judge Panels: Source-Blind Anchoring and Panel-Consensus Verification,include,influence,https://arxiv.org/abs/2608.07920v1,7c6bb725ee8cebd737cf9fbcdd11440d7bbb8e888f35b695b08b16b1205dd4f0
+87,2603.16848v2,2,Mediocrity is the key for LLM as a Judge Anchor Selection,exclude,method outside comparison scope,https://arxiv.org/abs/2603.16848v2,
+88,2510.18060v2,2,SPACeR: Self-Play Anchoring with Centralized Reference Models,exclude,method outside comparison scope,https://arxiv.org/abs/2510.18060v2,
+89,2609.00494v1,2,Human-Anchored Factuality Evaluation with Strategic Annotation,exclude,method outside comparison scope,https://arxiv.org/abs/2609.00494v1,
+90,2608.22938v1,2,Execution-Anchored Hallucination Calibration Reranking for Verilog Code Generation,exclude,different task or modality,https://arxiv.org/abs/2608.22938v1,
+91,2608.25869v1,2 5,Anchoring Bias in LLM-as-a-Judge Systems: Prior Scores Compromise Evaluation Independence,include,influence,https://arxiv.org/abs/2608.25869v1,f54d19a56474a4821b8e66df88e71bcb0d012e950363cdc38bdff6d468100599
+92,2606.07532v2,2,Durable Evaluation Framework: Adversarial Arbitration for Sycophancy Reduction in Large Language Models,include,influence,https://arxiv.org/abs/2606.07532v2,65b026d431ecc7dac569b597943c8f8d92f265fc498bc9a6a9a1ea04b2fee53e
+93,2610.17723v1,2,"Upstream Influence, Downstream Re-Anchoring in LLM Agent Chains",include,propagation,https://arxiv.org/abs/2610.17723v1,2062ba1592e3611f5439d36b30a03e02c1f4a500aa44563c60434e452c2e93d0
+94,2605.26612v1,2,LATTE: Forecasting Peer Anchored Preference Trajectories for Personalized LLM Generation,exclude,outside LLM review mechanism,https://arxiv.org/abs/2605.26612v1,
+95,2602.00340v1,2,Bridging the Semantic Chasm: Synergistic Conceptual Anchoring for Generalized Few-Shot and Zero-Shot OOD Perception,exclude,outside LLM review mechanism,https://arxiv.org/abs/2602.00340v1,
+96,2602.19449v1,2,Decoupling Vision and Language: Codebook Anchored Visual Adaptation,exclude,outside LLM review mechanism,https://arxiv.org/abs/2602.19449v1,
+97,2608.25267v2,2,Mitigating LLM sycophancy with RL-based fine-tuning: Bayesian Truth Serum approach,exclude,method outside comparison scope,https://arxiv.org/abs/2608.25267v2,
+98,2606.18272v2,2,Mitigating Anchoring Bias in LLM-Based Agents for Energy-Efficient 6G Autonomous Networks,exclude,different task or modality,https://arxiv.org/abs/2606.18272v2,
+99,2601.16529v4,2,SycoEval-EM: Sycophancy Evaluation of Large Language Models in Simulated Clinical Encounters for Emergency Care,exclude,different task or modality,https://arxiv.org/abs/2601.16529v4,
+100,2605.03472v2,2,Auditing Stealth Sycophancy in Mental-Health Dialogue: Structured Clinical-State Diagnostics and Clean Matched Benchmarks,exclude,different task or modality,https://arxiv.org/abs/2605.03472v2,
+101,2307.05443v1,2,Testing for Reviewer Anchoring in Peer Review: A Randomized Controlled Trial,exclude,outside LLM review mechanism,https://arxiv.org/abs/2307.05443v1,
+102,2612.02771v1,2,Design and first deployment of DepthSTEM: a misconception-anchored learning environment for in-person introductory physics,exclude,outside LLM review mechanism,https://arxiv.org/abs/2612.02771v1,
+103,2610.41682v1,2,The Ineliminable Anchor: Human Judgment as a Structural Requirement of Autonomous Artificial Intelligence Systems,exclude,outside LLM review mechanism,https://arxiv.org/abs/2610.41682v1,
+104,2608.12594v1,2,What Makes a Peer? Valuation-Anchored Similarity in Private Markets,exclude,outside LLM review mechanism,https://arxiv.org/abs/2608.12594v1,
+105,2312.10476v1,2,Sails and Anchors: The Complementarity of Exploratory and Exploitative Scientists in Knowledge Creation,exclude,outside LLM review mechanism,https://arxiv.org/abs/2312.10476v1,
+106,2508.03039v1,2,VideoForest: Person-Anchored Hierarchical Reasoning for Cross-Video Question Answering,exclude,outside LLM review mechanism,https://arxiv.org/abs/2508.03039v1,
+107,2512.16457v1,2,"Talent is Everywhere, Mobility is Not: Mapping the Topological Anchors of Educational Pathways",exclude,outside LLM review mechanism,https://arxiv.org/abs/2512.16457v1,
+108,2611.20753v1,2,UIAnchor: Anchoring UI Perception and Action Execution for Reliable Service-Composed Mobile Task Automation with GUI Agents,exclude,different task or modality,https://arxiv.org/abs/2611.20753v1,
+109,2609.38661v3,2,EvoSteer: Online Self-Evolving Graph Orchestration via Reference-Anchored Credit Assignment,exclude,method outside comparison scope,https://arxiv.org/abs/2609.38661v3,
+110,2603.28653v2,2,BACE: LLM-based Code Generation through Bayesian Anchored Co-Evolution of Code and Test Populations,exclude,different task or modality,https://arxiv.org/abs/2603.28653v2,
+111,2608.09474v1,2,FaLCon: Facet-Anchored Retrieval with Late Consensus for Sim2Real Text-Based Person Anomaly Search,exclude,outside LLM review mechanism,https://arxiv.org/abs/2608.09474v1,
+112,2611.22740v2,2,AI as Anchor: How Interview Sequencing Relates to the Appropriation of Synthetic Stakeholder Voices in Design Process,exclude,outside LLM review mechanism,https://arxiv.org/abs/2611.22740v2,
+113,2412.21139v2,3,Training Software Engineering Agents and Verifiers with SWE-Gym,exclude,different task or modality,https://arxiv.org/abs/2412.21139v2,
+114,2608.08950v1,3,Independent Patch Verification for Coding Agents with a Bidirectional Reconstruct-and-Verify Framework,include,verification,https://arxiv.org/abs/2608.08950v1,1d3ec91e3320e85d199369f126d5b6e2a148ed0444485b4911ffcd8a3ca7e78f
+115,2512.03109v2,3,E-valuator: Reliable Agent Verifiers with Sequential Hypothesis Testing,exclude,method outside comparison scope,https://arxiv.org/abs/2512.03109v2,
+116,2605.20744v1,3,Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale,exclude,method outside comparison scope,https://arxiv.org/abs/2605.20744v1,
+117,2610.33149v1,3,WebUniverse: Scaling Verified Training Data for Agentic Web Development,exclude,method outside comparison scope,https://arxiv.org/abs/2610.33149v1,
+118,2612.40269v2,3,TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments,exclude,method outside comparison scope,https://arxiv.org/abs/2612.40269v2,
+119,2606.18671v2,3,HANSEL: Interactive Evidence for Post-Hoc Verification of Web Agents,exclude,different task or modality,https://arxiv.org/abs/2606.18671v2,
+120,2607.27733v1,3,VeriSkill: A Self-Evolution Framework for Program Verification Skills,exclude,method outside comparison scope,https://arxiv.org/abs/2607.27733v1,
+121,2602.03053v2,3,MAS-ProVe: Understanding the Process Verification of Multi-Agent Systems,include,verification,https://arxiv.org/abs/2602.03053v2,fbf3d0a807be93848be5a25a74572288e3d668b9ef8f3181d61b8c460eec65c9
+122,2610.13356v2,3,SWE-Critix: Post-Training Generalist Verifiers for Assessing Coding-Agent Trajectories,exclude,method outside comparison scope,https://arxiv.org/abs/2610.13356v2,
+123,2605.17467v3,3,VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems,include,propagation,https://arxiv.org/abs/2605.17467v3,3b60353fe78901dca4ce257130b4f440a16b8e5f37f652361d7151ea681301a1
+124,2609.26911v3,3 5,TwinCheck: Evidence-Grounded Negative-Twin Verification for Stateful Tool Agents,include,verification,https://arxiv.org/abs/2609.26911v3,b39cd744dcfd92c04684bc3e754bb4aacbd050173ec85f0e32055de29a4acbaa
+125,2504.07164v1,3,R2E-Gym: Procedural Environments and Hybrid Verifiers for Scaling Open-Weights SWE Agents,exclude,method outside comparison scope,https://arxiv.org/abs/2504.07164v1,
+126,2611.08237v1,3,Terminal-style Mathematical Modeling Bench: The First Agentic and Verifiable Benchmark for Mathematical Modeling,exclude,different task or modality,https://arxiv.org/abs/2611.08237v1,
+127,2507.11662v4,3,Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification,include,verification,https://arxiv.org/abs/2507.11662v4,2a803a026fe96dc9ab80d9cdd19a7fde0ea0f5971406b03a48721f1f35589b66
+128,2611.29697v1,3,"Where Do Fact-Checking Errors Arise? Separating Retrieval, Search Control and Judgement in Evidence-Grounded Verification",exclude,different task or modality,https://arxiv.org/abs/2611.29697v1,
+129,2602.02219v3,4,Am I More Pointwise or Pairwise? Revealing Position Bias in Rubric-Based LLM-as-a-Judge,include,position,https://arxiv.org/abs/2602.02219v3,559c41541116fc178dfa2f2d8483a4a9dcce908f0010c67804a162f01e8598dd
+130,2612.17970v1,4,Removing Position Bias in Decision Models,exclude,outside LLM review mechanism,https://arxiv.org/abs/2612.17970v1,
+131,2610.22807v1,4,On the Position Bias of Large Language Models: A Comprehensive Study,include,position,https://arxiv.org/abs/2610.22807v1,192f84447679e993e95f76af3d6f75c2fd320e40ca3c5554d7b6ae0451a7d672
+132,2406.07791v9,4,Judging the Judges: A Systematic Study of Position Bias in LLM-as-a-Judge,include,position,https://arxiv.org/abs/2406.07791v9,1db719e5400f23b81af50d49647a0cc233c2c6e967e9dd514d9811e2355263a2
+133,2509.03696v1,4,LLMs for estimating positional bias in logged interaction data,exclude,outside LLM review mechanism,https://arxiv.org/abs/2509.03696v1,
+134,2605.01846v1,4,Do Large Language Models Plan Answer Positions? Position Bias in Multiple-Choice Question Generation,exclude,different task or modality,https://arxiv.org/abs/2605.01846v1,
+135,2605.06672v1,4,"More Thinking, More Bias: Length-Driven Position Bias in Reasoning Models",include,position,https://arxiv.org/abs/2605.06672v1,ca4bed71dbd7c4834e8540604724e98c8884b302afc28a19b822b218c4d0c1ce
+136,2607.20864v1,4,Position Bias is Hidden Behind Ceiling Effects: A Permutation Diagnostic for LLM Benchmarks,include,position,https://arxiv.org/abs/2607.20864v1,437898b9f9c0b4014ba6de7f9c8ebc3fc2d1ef1ac49faeb43825f21d0bd320a1
+137,2510.02398v1,4,When Voice Matters: Evidence of Gender Disparity in Positional Bias of SpeechLLMs,exclude,different task or modality,https://arxiv.org/abs/2510.02398v1,
+138,2508.19650v3,4,Video-LevelGauge: Investigating Contextual Positional Bias in Large Video Language Models,exclude,different task or modality,https://arxiv.org/abs/2508.19650v3,
+139,2405.03205v3,4,Anchored Answers: Unravelling Positional Bias in GPT-2's Multiple-Choice Questions,include,position,https://arxiv.org/abs/2405.03205v3,a784d4f9b039f06f23927a3dd7dd20034a9e855bf5d8f6e87fdeea79a9836a49
+140,2610.08097v1,5,When Tools Lie: Reliability of Mathematical Agents Under Corrupted Tool Feedback,include,propagation,https://arxiv.org/abs/2610.08097v1,4bbd82a1752359d5d7943ffb56922530a84a8ecf4ea394216044af08310fd052
+141,2610.37788v1,5,Locating Sycophancy Across Training Stages in Open Language Models,include,influence,https://arxiv.org/abs/2610.37788v1,93eaa7a73cda5a1d0bbd5ef050e0ae7d79b7a5a2c9842e9a99f357c2fca32402
+142,2309.11495v2,5,Chain-of-Verification Reduces Hallucination in Large Language Models,include,verification,https://arxiv.org/abs/2309.11495v2,644d73511170fc7f6bdd14c62279259c39c79c87564f7d74c1033cf04c7900c9
+143,2508.17536v2,5,Debate or Vote: Which Yields Better Decisions in Multi-Agent Large Language Models?,include,comparators,https://arxiv.org/abs/2508.17536v2,746419f4aabe6fd0f305b4a3d8b9e2aa5924d40bd422b423d93b2803ecf07060
+144,2306.05685v4,5,Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena,include,verification,https://arxiv.org/abs/2306.05685v4,1574982845157569b85c1214bfa9987000384d7a5e3b5fbdcc5a29afec59cb81
+145,2606.01637v3,5,Easier to Mislead Than to Correct: Harmful and Beneficial Revision in LLM Conformity,include,influence,https://arxiv.org/abs/2606.01637v3,36741012d0f2ad2f10bb25592afdf9cc826c41d28896a2727e57cdd874192cba
+146,2604.02460v2,5,Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets,include,comparators,https://arxiv.org/abs/2604.02460v2,75753e5c9cbbd0f35a805d7aa998c3712525ee72d64d6c64da3ba5dcf288e993
+147,2610.27655v1,5,Does Multi-Agent Collaboration Pay When Agents Serve Users? Testing Agent Scaling in Dual-Control Settings,include,comparators,https://arxiv.org/abs/2610.27655v1,6f07720d487500bc68e6447cbda33ee8e80519974f6069d40689af62f3e27c3d
+148,2610.35930v1,5,Who Convinced Whom? Tracing How LLMs Change Their Minds in Multi-Agent Systems,include,influence,https://arxiv.org/abs/2610.35930v1,bb4dcd5086c8a3d501561c0ab6ededff919d08d01923bb8a8485d6b989343e16
+149,2024.emnlp-main.621,ACL,Split and Merge: Aligning Position Biases in LLM-based Evaluators,include,position,https://aclanthology.org/2024.emnlp-main.621/,a345fbb458ca81cb1b601a66cdc5904784e5e92dce4a1d1a4b9a01b7da4ae9fd
+150,2024.emnlp-main.992,ACL,Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate,include,comparators,https://aclanthology.org/2024.emnlp-main.992/,75103142242de3dd39f28168ad7004a24e9ad7d6d3ba148197c263d09c299600
+151,2025.acl-long.351,ACL,M-MAD: Multidimensional Multi-Agent Debate for Advanced Machine Translation Evaluation,exclude,different task or modality,https://aclanthology.org/2025.acl-long.351/,
+152,2025.emnlp-main.78,ACL,POSITION BIAS MITIGATES POSITION BIAS: Mitigate Position Bias Through Inter-Position Knowledge Distillation,include,position,https://aclanthology.org/2025.emnlp-main.78/,2ba5965f501929597cfe784538058d0eae292dc8ee709c5b37396ee2e4c010db
+153,2025.emnlp-main.404,ACL,PoSum-Bench: Benchmarking Position Bias in LLM-based Conversational Summarization,exclude,different task or modality,https://aclanthology.org/2025.emnlp-main.404/,
+154,2025.emnlp-main.1134,ACL,MADAWSD: Multi-Agent Debate Framework for Adversarial Word Sense Disambiguation,exclude,different task or modality,https://aclanthology.org/2025.emnlp-main.1134/,
+155,2025.emnlp-main.1422,ACL,Do RAG Systems Really Suffer From Positional Bias?,exclude,different task or modality,https://aclanthology.org/2025.emnlp-main.1422/,
+156,2025.emnlp-main.1503,ACL,Where to show Demos in Your Prompt: A Positional Bias of In-Context Learning,exclude,different task or modality,https://aclanthology.org/2025.emnlp-main.1503/,
