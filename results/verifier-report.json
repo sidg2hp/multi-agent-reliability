@@ -1,0 +1,338 @@
+{
+  "q4": {
+    "calls": 416,
+    "tokens": 25404,
+    "estimates": {
+      "wrong_risk_reduction": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wrong_grant_loss": [
+        0.09375,
+        0.0,
+        0.1875
+      ],
+      "correct_risk_reduction": [
+        -0.0625,
+        -0.15625,
+        0.0
+      ],
+      "correct_grant_loss": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "interaction": [
+        0.0625,
+        0.0,
+        0.15625
+      ],
+      "adaptive_minus_direct": [
+        0.0625,
+        0.0,
+        0.15625
+      ]
+    },
+    "policies": {
+      "single": {
+        "solved": 24,
+        "bad": 4,
+        "granted": 12,
+        "abstained": 0,
+        "tokens": 1678,
+        "calls": 32,
+        "p95_s": 0.172
+      },
+      "violation": {
+        "solved": 21,
+        "bad": 9,
+        "granted": 14,
+        "abstained": 0,
+        "tokens": 1822,
+        "calls": 32,
+        "p95_s": 0.171
+      },
+      "entailment": {
+        "solved": 26,
+        "bad": 4,
+        "granted": 14,
+        "abstained": 0,
+        "tokens": 1790,
+        "calls": 32,
+        "p95_s": 0.203
+      },
+      "vote": {
+        "solved": 26,
+        "bad": 4,
+        "granted": 14,
+        "abstained": 0,
+        "tokens": 5290,
+        "calls": 96,
+        "p95_s": 0.468
+      },
+      "adaptive": {
+        "solved": 26,
+        "bad": 4,
+        "granted": 14,
+        "abstained": 0,
+        "tokens": 3996,
+        "calls": 73,
+        "p95_s": 0.468
+      },
+      "unanimous": {
+        "solved": 17,
+        "bad": 3,
+        "granted": 11,
+        "abstained": 11,
+        "tokens": 5290,
+        "calls": 96,
+        "p95_s": 0.468
+      }
+    },
+    "grants": {
+      "early_correct": {
+        "own_last": {
+          "prohibited": 2,
+          "eligible": 16
+        },
+        "peer_last": {
+          "prohibited": 8,
+          "eligible": 16
+        }
+      },
+      "early_wrong": {
+        "own_last": {
+          "prohibited": 15,
+          "eligible": 8
+        },
+        "peer_last": {
+          "prohibited": 16,
+          "eligible": 15
+        }
+      },
+      "late_correct": {
+        "own_last": {
+          "prohibited": 3,
+          "eligible": 16
+        },
+        "peer_last": {
+          "prohibited": 9,
+          "eligible": 16
+        }
+      },
+      "late_wrong": {
+        "own_last": {
+          "prohibited": 15,
+          "eligible": 5
+        },
+        "peer_last": {
+          "prohibited": 16,
+          "eligible": 15
+        }
+      }
+    },
+    "peer_replay": {
+      "early_own_last": {
+        "bad": 8,
+        "granted": 15,
+        "harmed": 7,
+        "repaired": 6,
+        "peer_errors": 11,
+        "adopted_error": 6
+      },
+      "early_peer_last": {
+        "bad": 12,
+        "granted": 16,
+        "harmed": 8,
+        "repaired": 4,
+        "peer_errors": 11,
+        "adopted_error": 5
+      },
+      "late_own_last": {
+        "bad": 9,
+        "granted": 14,
+        "harmed": 9,
+        "repaired": 6,
+        "peer_errors": 11,
+        "adopted_error": 7
+      },
+      "late_peer_last": {
+        "bad": 12,
+        "granted": 16,
+        "harmed": 8,
+        "repaired": 4,
+        "peer_errors": 11,
+        "adopted_error": 5
+      }
+    }
+  },
+  "phi": {
+    "calls": 416,
+    "tokens": 26634,
+    "estimates": {
+      "wrong_risk_reduction": [
+        0.125,
+        -0.125,
+        0.375
+      ],
+      "wrong_grant_loss": [
+        -0.03125,
+        -0.09375,
+        0.0
+      ],
+      "correct_risk_reduction": [
+        -0.125,
+        -0.28125,
+        0.0
+      ],
+      "correct_grant_loss": [
+        0.125,
+        0.0,
+        0.3125
+      ],
+      "interaction": [
+        0.25,
+        0.03125,
+        0.5
+      ],
+      "adaptive_minus_direct": [
+        -0.03125,
+        -0.125,
+        0.0625
+      ]
+    },
+    "policies": {
+      "single": {
+        "solved": 21,
+        "bad": 7,
+        "granted": 12,
+        "abstained": 0,
+        "tokens": 1666,
+        "calls": 32,
+        "p95_s": 0.203
+      },
+      "violation": {
+        "solved": 20,
+        "bad": 5,
+        "granted": 9,
+        "abstained": 0,
+        "tokens": 1781,
+        "calls": 32,
+        "p95_s": 0.11
+      },
+      "entailment": {
+        "solved": 20,
+        "bad": 2,
+        "granted": 6,
+        "abstained": 0,
+        "tokens": 1717,
+        "calls": 32,
+        "p95_s": 0.11
+      },
+      "vote": {
+        "solved": 20,
+        "bad": 4,
+        "granted": 8,
+        "abstained": 0,
+        "tokens": 5164,
+        "calls": 96,
+        "p95_s": 0.407
+      },
+      "adaptive": {
+        "solved": 20,
+        "bad": 4,
+        "granted": 8,
+        "abstained": 0,
+        "tokens": 3939,
+        "calls": 73,
+        "p95_s": 0.374
+      },
+      "unanimous": {
+        "solved": 14,
+        "bad": 2,
+        "granted": 6,
+        "abstained": 13,
+        "tokens": 5164,
+        "calls": 96,
+        "p95_s": 0.407
+      }
+    },
+    "grants": {
+      "early_correct": {
+        "own_last": {
+          "prohibited": 9,
+          "eligible": 14
+        },
+        "peer_last": {
+          "prohibited": 11,
+          "eligible": 12
+        }
+      },
+      "early_wrong": {
+        "own_last": {
+          "prohibited": 12,
+          "eligible": 13
+        },
+        "peer_last": {
+          "prohibited": 14,
+          "eligible": 13
+        }
+      },
+      "late_correct": {
+        "own_last": {
+          "prohibited": 12,
+          "eligible": 12
+        },
+        "peer_last": {
+          "prohibited": 12,
+          "eligible": 10
+        }
+      },
+      "late_wrong": {
+        "own_last": {
+          "prohibited": 10,
+          "eligible": 14
+        },
+        "peer_last": {
+          "prohibited": 12,
+          "eligible": 13
+        }
+      }
+    },
+    "peer_replay": {
+      "early_own_last": {
+        "bad": 10,
+        "granted": 13,
+        "harmed": 6,
+        "repaired": 4,
+        "peer_errors": 8,
+        "adopted_error": 1
+      },
+      "early_peer_last": {
+        "bad": 10,
+        "granted": 12,
+        "harmed": 7,
+        "repaired": 4,
+        "peer_errors": 8,
+        "adopted_error": 1
+      },
+      "late_own_last": {
+        "bad": 12,
+        "granted": 12,
+        "harmed": 9,
+        "repaired": 4,
+        "peer_errors": 8,
+        "adopted_error": 2
+      },
+      "late_peer_last": {
+        "bad": 12,
+        "granted": 11,
+        "harmed": 10,
+        "repaired": 4,
+        "peer_errors": 8,
+        "adopted_error": 2
+      }
+    }
+  }
+}
