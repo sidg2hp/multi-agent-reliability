@@ -1,0 +1,59 @@
+[
+  {
+    "seed": 13,
+    "params": 9282,
+    "train_correct": [
+      2326,
+      2329,
+      2364,
+      2359,
+      2417,
+      2461,
+      2542,
+      2714,
+      2798,
+      2883
+    ],
+    "test_correct": 718,
+    "majority_correct": 330,
+    "fit_and_check_s": 3.8290000000001783
+  },
+  {
+    "seed": 29,
+    "params": 9282,
+    "train_correct": [
+      2324,
+      2327,
+      2324,
+      2472,
+      2530,
+      2519,
+      2575,
+      2662,
+      2716,
+      2840
+    ],
+    "test_correct": 689,
+    "majority_correct": 330,
+    "fit_and_check_s": 2.5
+  },
+  {
+    "seed": 43,
+    "params": 9282,
+    "train_correct": [
+      2330,
+      2328,
+      2327,
+      2322,
+      2438,
+      2471,
+      2489,
+      2525,
+      2590,
+      2659
+    ],
+    "test_correct": 670,
+    "majority_correct": 330,
+    "fit_and_check_s": 2.25
+  }
+]
