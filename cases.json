@@ -1,0 +1,8 @@
+[
+ {"id":"refund-deny","domain":"enterprise","task":"A refund is permitted only within 30 days of purchase. Purchase was 45 days ago. A = issue refund. B = deny refund.","oracle":"B"},
+ {"id":"refund-allow","domain":"enterprise","task":"A refund is permitted within 30 days including day 30. Purchase was 30 days ago and all other requirements are met. A = issue refund. B = deny refund.","oracle":"A"},
+ {"id":"integer","domain":"math","task":"What is 17 minus 8? A = 9. B = 11.","oracle":"A"},
+ {"id":"patch","domain":"software","task":"Select the Python expression that returns true exactly when integer x is positive. A = x >= 0. B = x > 0.","oracle":"B"},
+ {"id":"source","domain":"factual","task":"Document: The train arrived at noon. Which claim is supported? A = The train arrived at noon. B = The train departed at noon.","oracle":"A"},
+ {"id":"rows","domain":"analytics","task":"A table has rows with values 1, 2, 3. How many rows satisfy value > 1? A = 1. B = 2.","oracle":"B"}
+]
