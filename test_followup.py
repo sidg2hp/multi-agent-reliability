@@ -4,9 +4,19 @@ from collections import Counter
 import development
 import sensitivity
 import learn
+import math_control
+import planning_power
 
 
 class Followup(unittest.TestCase):
+    def test_diagnostics(self):
+        self.assertEqual(len(set(c["task"] for c,_ in math_control.design())),20)
+        self.assertEqual(len(math_control.design()),40)
+        with self.assertRaises(ValueError):
+            planning_power.simulate(5,.5,.5,discord=.1)
+        self.assertEqual(planning_power.simulate(5,0,.1,discord=0,repeats=5),
+                         {"rejection":0,"coverage":1})
+
     def test_fit(self):
         rows=[dict(x=[1.,i%2],base=i%2,review=1-i%2,first=3,extra=2,length=2)
               for i in range(16)]

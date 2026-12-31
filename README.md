@@ -2,11 +2,43 @@
 
 Does seeing another agent's recommendation before making an independent judgment change the risk of a wrong action? This repository provides a local evaluation harness, a model admission screen and a research protocol for testing that question.
 
-**Status — development screening.** The current tasks are synthetic binary decisions. No live refunds, code execution, external inference, training or production deployment. No conclusion about multi-agent superiority follows from these results.
+**Status — engineering pilot completed.** Local Qwen3 4B completed 120 trials and 300 calls. All scores replayed. There were 42 successful decisions and zero invalid final formats. Greedy repetitions matched exactly. These are 15 unique synthetic cases, not a confirmatory evaluation.
+
+[Pilot findings](docs/FINDINGS.md) · [Study design](docs/PILOT.md) · [CPU routing and verification](docs/DEVELOPMENT.md)
+
+## Reproduce the pilot
+
+Use Python 3.12. The software scorer requires Wasmtime. No Docker daemon is needed. Use the same Python executable for installation and replay.
+
+```powershell
+uv venv --python 3.12
+$python = ".\.venv\Scripts\python.exe"
+uv pip install --python $python -r requirements.txt
+& $python -m unittest -v
+& $python pilot_report.py results/pilot.json
+& $python pilot_report.py results/intervention.json
+& $python sensitivity.py results/order-control.json
+& $python math_control.py
+& $python learn.py
+& $python planning_power.py
+```
+
+These checks use the published observations. No inference or model download is required. To generate new decisions on a compatible Windows laptop, run the following after installing the dependencies. The first line fetches the pinned local runtime and checkpoint.
+
+```powershell
+.\setup.ps1 -Models q4
+& $python experiment.py pilot runs/fresh.db --preflight
+& $python experiment.py pilot runs/fresh.db
+& $python experiment.py pilot runs/fresh.db --replay
+& $python pilot_report.py runs/fresh.json --export runs/fresh.db
+& $python experiment.py intervention runs/controls.db
+```
+
+Inspect the first 12 trials before expanding. Reuse the database to resume durable calls. Use a different database after changing code, model or environment. The SQLite experiment runner records solver and reviewer messages, use of private scoring keys is confined to the scorer and scripted intervention builder. Only the validated integer operator enters the disposable Wasm program. No live funds or arbitrary repository code are involved.
 
 [Evidence map](review/README.md) · [Screening ledger](review/screening.csv) · [Study roadmap](docs/ROADMAP.md) · [Admission protocol](docs/SCREEN.md) · [Initial gap review](docs/GAPS.md)
 
-## What ran
+## Earlier model screen
 
 Four pinned Q4_K_M models, 24 propositions each, five calls per proposition, 480 local calls in total. Eight examples each cover a refund policy, arithmetic and Python comparisons. Each template has equal numbers of true and false cases. These are development fixtures with shared structure, not 24 independently sampled task families.
 
@@ -23,10 +55,9 @@ The paired policy protects decisions from inconsistent ordering but cannot guara
 
 ## Verify without downloads
 
-From the repository root with Python 3.12, no third-party Python packages are needed.
+The earlier model screen alone uses the standard library. Full tests require the dependencies above.
 
 ```sh
-python -m unittest -v
 python report.py
 ```
 
@@ -54,7 +85,7 @@ Use fresh output names. Setup with only `-Models q4` suffices for the default sm
 - One temporary llama.cpp b13852 process binds to authenticated loopback. The local adapter loads a single model and disables prompt reuse. Greedy generation uses seed 41 and passes the non-thinking option. Token counts depend on model tokenizer.
 - A per-checkout Windows file lock serializes workers. A SQLite ledger reserves up to 15 seconds ahead, refunds unused time on normal exit and resets by local date. Four hours is the default daily ceiling and six the maximum for configured runs. A crash can charge the reserved tail. Launches before installation of the ledger, other checkouts and unrelated processes are outside its accounting.
 - The watchdog samples system RAM, disk, GPU memory, utilization and temperature approximately every three seconds. It stops the worker on telemetry failure, low headroom, temperature at or above 85°C or quota exhaustion. These are software guardrails with sampling latency. They cannot guarantee hardware safety or enforce a system-wide quota.
-- Local traces are saved after completed trials. An interrupted trace fails completeness checks. Automatic recovery, isolated code testing, the full 120-trial pilot, model training and enterprise features remain future work. Do not run untrusted code through this prototype.
+- The SQLite runner checkpoints after each completed call. The older smoke scripts only save completed trials. The CPU baselines are experimental. Arbitrary code execution, full LLM training and enterprise deployment are outside this release.
 
 ## Research boundaries
 

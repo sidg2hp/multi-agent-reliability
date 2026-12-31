@@ -38,3 +38,13 @@ No significance test, power estimate or publication claim is justified from six 
 The [follow-up](../results/order-control.json) uses 12 distinct sets of facts under the same policy. Each initial verdict branches to both final message orders. The no-advice condition has only one final order. Across 204 calls, changing only the order of prior answers altered 7/12 late-wrong decisions, 2/12 late-correct decisions, 1/12 early-correct decisions and no early-wrong or neutral decisions. With wrong advice delayed, success dropped from 10/12 when the reviewer's own answer appeared last to 5/12 with the peer last. Both had one unauthorized refund. The neutral UNKNOWN cue is a semantic control, not guaranteed to match token length.
 
 The initial pattern depends on presentation. Cross order with timing in any new protocol. Do not interpret agreement as evidence that independent reasoning succeeded. Preserve first decisions and losses on legitimate grants. The follow-up was designed after seeing the pilot and is exploratory.
+
+## Decoding diagnostic
+
+On 20 additional numeric instances of the same five templates, the direct numeric grammar returned 0/20 correct with 20 parseable results. Under identical prompts and a 24-token output cap, free generation returned 20 unparseable outputs. These count as failures in the end-to-end protocol. The second condition does not identify arithmetic accuracy. Raw free text was discarded and invalid strings are represented by null. See [observations](../results/math-control.json). A longer answer budget and a separate final-answer field need validation before a scored math study.
+
+## Planning sensitivity
+
+[Monte Carlo scenarios](../results/power.csv) are hypothetical, not fits to the six observed risks. Each family has four tasks. A task's paired interaction is +1 or −1 with combined probability 0.30 and zero otherwise. The positive probability is (0.30 + effect)/2. This excludes ±2 contrasts. Families either share a single draw across their tasks or draw independently, producing within-family correlation 0.1 or 0.5. The simulation uses 2,000 replicates per cell, equal family weights and a two-sided normal interval over independent family means.
+
+For an illustrative 10 percentage point effect at 120 families, rejection rates are 94.2% and 72.25% respectively. The high-correlation null rejects 6.15% at that size. Coverage varies from 93.5% to 95.35% across the grid. Monte Carlo uncertainty alone can be about 1.1 percentage points standard error. The simulation is a sensitivity check, not a validated sample size. It must be revised for message order, actual discordance, both signs of extreme interactions and the agreed minimum practical effect. Do not scale up from these figures alone.
