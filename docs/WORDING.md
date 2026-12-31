@@ -1,0 +1,5 @@
+# Explicit decision mapping sensitivity
+
+A change of cases and instructions between the eight- and sixteen-family screens confounds comparisons. Repeat the sixteen-family design on both checkpoints with exactly one newline and sentence added after the facts, before all checks and messages. The sentence specifies the mapping of rule satisfaction to ALLOW or DENY. Hold task, seed, model, order, branch randomization and grammar fixed. The sentence is redundant and may distract the yes/no checks. Do not select the better prompt for pooled reporting.
+
+Post hoc development study, specified before 832 additional calls. Compare all four absolute risks, eligible completion, wrong-advice benefit and interaction against the original wording. Recalculate the range over assignments of eight wrong recommendations to sixteen prohibited cases, holding the advice given to a case constant across both orders. Report reversals or collapse of the range. Check all three single-call controls against voting. Wording changes input length, and a later run cannot exclude runtime variability. Do not label this as new independent data.
