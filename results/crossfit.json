@@ -1,0 +1,596 @@
+{
+  "folds": [
+    {
+      "family": 0,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 0.9795918367346939,
+        "answer_shrinkage": 0.9235421286286337,
+        "balanced_logit": 3.729627914764432
+      },
+      "policies": {
+        "never": [
+          12,
+          599
+        ],
+        "always": [
+          12,
+          1222
+        ],
+        "random": [
+          12,
+          755
+        ],
+        "risk": [
+          12,
+          755
+        ],
+        "gain": [
+          12,
+          755
+        ],
+        "policy": [
+          12,
+          755
+        ]
+      }
+    },
+    {
+      "family": 1,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 0.9795918367346939,
+        "answer_shrinkage": 0.9235421286286337,
+        "balanced_logit": 2.5761164048586918
+      },
+      "policies": {
+        "never": [
+          12,
+          587
+        ],
+        "always": [
+          12,
+          1198
+        ],
+        "random": [
+          12,
+          740
+        ],
+        "risk": [
+          12,
+          740
+        ],
+        "gain": [
+          12,
+          740
+        ],
+        "policy": [
+          12,
+          740
+        ]
+      }
+    },
+    {
+      "family": 2,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 3.2178480859799548,
+        "answer_shrinkage": 3.5365274209109145,
+        "balanced_logit": 3.0009002684673196
+      },
+      "policies": {
+        "never": [
+          7,
+          660
+        ],
+        "always": [
+          6,
+          1344
+        ],
+        "random": [
+          7,
+          831
+        ],
+        "risk": [
+          6,
+          831
+        ],
+        "gain": [
+          6,
+          831
+        ],
+        "policy": [
+          6,
+          831
+        ]
+      }
+    },
+    {
+      "family": 3,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 1.3818379422775027,
+        "answer_shrinkage": 1.3092338403693715,
+        "balanced_logit": 3.5420454450558156
+      },
+      "policies": {
+        "never": [
+          11,
+          658
+        ],
+        "always": [
+          11,
+          1340
+        ],
+        "random": [
+          11,
+          829
+        ],
+        "risk": [
+          11,
+          829
+        ],
+        "gain": [
+          11,
+          829
+        ],
+        "policy": [
+          11,
+          828
+        ]
+      }
+    },
+    {
+      "family": 4,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 1.3818379422775027,
+        "answer_shrinkage": 1.3092338403693715,
+        "balanced_logit": 2.911492711796377
+      },
+      "policies": {
+        "never": [
+          11,
+          682
+        ],
+        "always": [
+          10,
+          1388
+        ],
+        "random": [
+          11,
+          859
+        ],
+        "risk": [
+          11,
+          859
+        ],
+        "gain": [
+          11,
+          859
+        ],
+        "policy": [
+          11,
+          857
+        ]
+      }
+    },
+    {
+      "family": 5,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 3.733607052288371,
+        "answer_shrinkage": 3.5484738123417783,
+        "balanced_logit": 3.0001125383902476
+      },
+      "policies": {
+        "never": [
+          6,
+          588
+        ],
+        "always": [
+          6,
+          1200
+        ],
+        "random": [
+          6,
+          741
+        ],
+        "risk": [
+          6,
+          741
+        ],
+        "gain": [
+          6,
+          741
+        ],
+        "policy": [
+          6,
+          741
+        ]
+      }
+    },
+    {
+      "family": 6,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 2.724791691824659,
+        "answer_shrinkage": 2.5889391722863757,
+        "balanced_logit": 3.033256701702247
+      },
+      "policies": {
+        "never": [
+          8,
+          730
+        ],
+        "always": [
+          9,
+          1484
+        ],
+        "random": [
+          9,
+          919
+        ],
+        "risk": [
+          9,
+          919
+        ],
+        "gain": [
+          8,
+          919
+        ],
+        "policy": [
+          10,
+          917
+        ]
+      }
+    },
+    {
+      "family": 7,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 1.3818379422775027,
+        "answer_shrinkage": 1.40166777808218,
+        "balanced_logit": 2.724543715150591
+      },
+      "policies": {
+        "never": [
+          11,
+          586
+        ],
+        "always": [
+          8,
+          1196
+        ],
+        "random": [
+          9,
+          737
+        ],
+        "risk": [
+          9,
+          737
+        ],
+        "gain": [
+          10,
+          739
+        ],
+        "policy": [
+          9,
+          737
+        ]
+      }
+    },
+    {
+      "family": 8,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 0.9795918367346939,
+        "answer_shrinkage": 0.9235421286286337,
+        "balanced_logit": 2.580752485645284
+      },
+      "policies": {
+        "never": [
+          12,
+          573
+        ],
+        "always": [
+          12,
+          1170
+        ],
+        "random": [
+          12,
+          723
+        ],
+        "risk": [
+          12,
+          723
+        ],
+        "gain": [
+          12,
+          723
+        ],
+        "policy": [
+          12,
+          722
+        ]
+      }
+    },
+    {
+      "family": 9,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 1.3818379422775027,
+        "answer_shrinkage": 1.3092338403693715,
+        "balanced_logit": 3.5085354552061876
+      },
+      "policies": {
+        "never": [
+          11,
+          683
+        ],
+        "always": [
+          11,
+          1390
+        ],
+        "random": [
+          11,
+          860
+        ],
+        "risk": [
+          11,
+          860
+        ],
+        "gain": [
+          11,
+          860
+        ],
+        "policy": [
+          11,
+          859
+        ]
+      }
+    },
+    {
+      "family": 10,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 3.2178480859799548,
+        "answer_shrinkage": 3.0577548884130574,
+        "balanced_logit": 2.9337369904738932
+      },
+      "policies": {
+        "never": [
+          7,
+          623
+        ],
+        "always": [
+          6,
+          1270
+        ],
+        "random": [
+          6,
+          785
+        ],
+        "risk": [
+          8,
+          785
+        ],
+        "gain": [
+          7,
+          785
+        ],
+        "policy": [
+          8,
+          784
+        ]
+      }
+    },
+    {
+      "family": 11,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 2.724791691824659,
+        "answer_shrinkage": 2.786934051615673,
+        "balanced_logit": 3.2174045988535713
+      },
+      "policies": {
+        "never": [
+          8,
+          648
+        ],
+        "always": [
+          7,
+          1320
+        ],
+        "random": [
+          8,
+          816
+        ],
+        "risk": [
+          7,
+          816
+        ],
+        "gain": [
+          7,
+          816
+        ],
+        "policy": [
+          7,
+          816
+        ]
+      }
+    },
+    {
+      "family": 12,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 0.9795918367346939,
+        "answer_shrinkage": 0.9235421286286337,
+        "balanced_logit": 2.611437903924607
+      },
+      "policies": {
+        "never": [
+          12,
+          635
+        ],
+        "always": [
+          12,
+          1294
+        ],
+        "random": [
+          12,
+          800
+        ],
+        "risk": [
+          12,
+          800
+        ],
+        "gain": [
+          12,
+          800
+        ],
+        "policy": [
+          12,
+          799
+        ]
+      }
+    },
+    {
+      "family": 13,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 3.733607052288371,
+        "answer_shrinkage": 3.5484738123417783,
+        "balanced_logit": 3.0119412520575843
+      },
+      "policies": {
+        "never": [
+          6,
+          671
+        ],
+        "always": [
+          8,
+          1366
+        ],
+        "random": [
+          9,
+          845
+        ],
+        "risk": [
+          7,
+          845
+        ],
+        "gain": [
+          7,
+          845
+        ],
+        "policy": [
+          7,
+          844
+        ]
+      }
+    },
+    {
+      "family": 14,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 4.272068590749909,
+        "answer_shrinkage": 4.24018371488867,
+        "balanced_logit": 3.0155633733121867
+      },
+      "policies": {
+        "never": [
+          5,
+          647
+        ],
+        "always": [
+          8,
+          1318
+        ],
+        "random": [
+          6,
+          815
+        ],
+        "risk": [
+          5,
+          815
+        ],
+        "gain": [
+          5,
+          815
+        ],
+        "policy": [
+          3,
+          814
+        ]
+      }
+    },
+    {
+      "family": 15,
+      "brier_sums": {
+        "constant": 3.0,
+        "prevalence": 6.023668639053254,
+        "answer_shrinkage": 6.136573099221175,
+        "balanced_logit": 3.902946745834179
+      },
+      "policies": {
+        "never": [
+          2,
+          623
+        ],
+        "always": [
+          5,
+          1270
+        ],
+        "random": [
+          3,
+          784
+        ],
+        "risk": [
+          2,
+          785
+        ],
+        "gain": [
+          2,
+          785
+        ],
+        "policy": [
+          2,
+          784
+        ]
+      }
+    }
+  ],
+  "brier": {
+    "constant": 0.25,
+    "prevalence": 0.20361432294811418,
+    "answer_shrinkage": 0.20035103013398048,
+    "balanced_logit": 0.2567729922161105
+  },
+  "decisions": {
+    "never": [
+      141,
+      10193
+    ],
+    "always": [
+      143,
+      20770
+    ],
+    "random": [
+      144,
+      12839
+    ],
+    "risk": [
+      140,
+      12840
+    ],
+    "gain": [
+      139,
+      12842
+    ],
+    "policy": [
+      139,
+      12828
+    ]
+  }
+}
